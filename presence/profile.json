@@ -146,6 +146,87 @@
             "No official held-out scorecard, genuine full-leaderboard result, independent reproduction, competition submission or global first-place result was established.",
             "The merge does not establish AGI, production deployment, customers, revenue, legal ownership or worldwide priority."
           ]
+        },
+        {
+          "id": "brainstem-native-dcml-continuum-pr16",
+          "title": "Native structured DCML cycles for the five-wing Continuum",
+          "stage": "merged_public_source_ci_unexecuted_runtime_unverified",
+          "mergedAt": "2026-11-29T06:48:04Z",
+          "localDate": "2026-11-28",
+          "pullRequest": "https://github.com/KindredKJ/kindred-brainstem/pull/16",
+          "pullRequestAuthor": "KindredKJ",
+          "sourceHeadSha": "8cbb9cae13606c79237023fc873dbde904a6f6c4",
+          "mergeCommit": "6e90b3ecbcec54bc830ca43add0d3f8f561f1c7d",
+          "mergeCommitAuthor": "KindredKJ",
+          "mergeCommitter": "web-flow",
+          "source": "https://github.com/KindredKJ/kindred-brainstem/blob/6e90b3ecbcec54bc830ca43add0d3f8f561f1c7d/docs/NATIVE_CONTINUUM_FIVE_WING_EXECUTION.md",
+          "sourceBlobSha": "1a42ee490c7baa11c7be42f4a29acadd372ffc5b",
+          "summary": "Public source exposes provider-independent native structured DCML cycles through the existing BRAINSTEM model and loopback runtime, including recall-before-perception, strategy selection, prediction, counterfactuals, persistent evidence and optimistic state revision across isolated sessions sharing one cognitive identity.",
+          "attribution": "All six pull-request commits and the merge author are attributed by GitHub to KindredKJ, and the merge committer is web-flow. Unrelated prior repository content and dependencies are not attributed by this merge.",
+          "verification": {
+            "changedFiles": [
+              "brainstem/model/core.py",
+              "brainstem/model/dcml.py",
+              "brainstem/runtime/app.py",
+              "brainstem/runtime/service.py",
+              "brainstem/runtime/store.py",
+              "docs/NATIVE_CONTINUUM_FIVE_WING_EXECUTION.md",
+              "tests/test_native_dcml_continuum.py"
+            ],
+            "sourceBlobShas": {
+              "modelCore": "d5a946f3877f817f4c0af3ce947590c3cf0f73e8",
+              "dcml": "887215b8a1caa5bcba4621c9d9d25d5ab5832a8c",
+              "runtimeApp": "679211fb833773e8b52fcd01510fdebbaac72737",
+              "runtimeService": "8a54c5ed550930d2abd3851ba5f9332c2217e267",
+              "runtimeStore": "f6eec6e42b19bb671010d5b307c457a8f7d1560f",
+              "documentation": "1a42ee490c7baa11c7be42f4a29acadd372ffc5b",
+              "focusedTests": "c58872d2fbc8fa3bac8a55997a4235370e231841"
+            },
+            "workflowsEnumeratedWithoutEventFilter": true,
+            "sourceRuns": [
+              {
+                "id": 46235074468,
+                "name": "BRAINSTEM Governed Runtime CI",
+                "event": "pull_request",
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              }
+            ],
+            "mergeRuns": [
+              {
+                "id": 46235111765,
+                "name": "BRAINSTEM Governed Runtime CI",
+                "event": "push",
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              }
+            ],
+            "manualRunsReturned": 0,
+            "cancelledRunsReturned": 0,
+            "testScope": "The merged source contains focused tests for native sessions, shared identity across five wings, persistent state, recall ordering, adapter isolation, truth labels, concurrent revision fencing and explanation of unevaluated cycles. Both exact-SHA Python jobs returned empty recorded step lists, so GitHub Actions establishes no test, build or runtime execution. The source commit message reports 10/10 focused and 88/88 full pytest passing on Android clean-main verification, which remains first-party commit-message evidence without retained executable CI steps.",
+            "defaultBranchHeadAtObservation": "6e90b3ecbcec54bc830ca43add0d3f8f561f1c7d",
+            "githubReleasesAtObservation": [],
+            "matchingVercelDeployments": []
+          },
+          "truthLabels": {
+            "inferenceMode": "native_structured_policy",
+            "languageGenerationPerformed": false,
+            "externalOutcomeVerified": false,
+            "learningStatus": "not_evaluated"
+          },
+          "limitations": [
+            "Native structured policy inference is distinct from open-ended English generation.",
+            "Predictions and counterfactuals are not verified real-world outcomes.",
+            "No model-weight training, live local model execution, production deployment or independent efficacy benchmark is established.",
+            "Both exact-SHA workflows failed before recording executable steps.",
+            "No customers, revenue, AGI, legal ownership, independent recognition or worldwide-priority claim is established."
+          ],
+          "confidence": "High for public source, attribution, explicit truth labels, exact-SHA workflow enumeration, empty recorded steps, release inventory and default-head state; test execution, live runtime behavior and external efficacy remain unverified.",
+          "nextVerification": "Restore green exact-merge CI with retained steps and logs, execute the focused and full suites, and retain a restart-spanning five-session receipt chain showing recall order, monotonic state revisions and externally evaluated outcomes."
         }
       ]
     },
