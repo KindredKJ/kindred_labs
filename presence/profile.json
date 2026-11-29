@@ -2831,6 +2831,167 @@
           ],
           "confidence": "High for public source, attribution, exact-SHA workflow enumeration, empty recorded steps, deployment records and default-head state; repair execution and outcomes remain unverified.",
           "nextVerification": "Restore green exact-merge workflows with retained steps and logs, execute the focused repair suite, and retain a bounded experiment receipt chain linking diagnosis, synthesis, staging, independent full verification and an authorized disposition."
+        },
+        {
+          "id": "sdpn-signed-agent-offers-pr62",
+          "title": "Signed commercial offers and durable local discovery source",
+          "stage": "merged_public_source_production_deployment_ci_unexecuted",
+          "mergedAt": "2026-11-29T06:30:43Z",
+          "localDate": "2026-11-28",
+          "pullRequest": "https://github.com/KindredKJ/strata-data-port-network/pull/62",
+          "pullRequestAuthor": "KindredKJ",
+          "sourceHeadSha": "af30a0fc0e539c1bf953a810b2392257537c1a2b",
+          "mergeCommit": "c53066f7bd284f5e431c6bc5e1a4fc83887b7229",
+          "mergeCommitAuthor": "KindredKJ",
+          "mergeCommitter": "web-flow",
+          "source": "https://github.com/KindredKJ/strata-data-port-network/blob/c53066f7bd284f5e431c6bc5e1a4fc83887b7229/docs/AGENT-ECONOMY-ACTIVATION.md",
+          "sourceBlobSha": "1f9e9ff678dcbb8def2eb20cf95ffd5f6aa23694",
+          "summary": "Public source adds Community-identity-bound signed commercial offers, bounded validation, revision and withdrawal controls, a process-local search index and a transactional SQLite-backed durable index with quotas and restart persistence. Broader economy activation layers remain planned.",
+          "attribution": "All seven pull-request commits and the merge author are attributed by GitHub to KindredKJ, and the merge committer is web-flow. Unrelated prior repository content and dependencies are not attributed by this merge.",
+          "verification": {
+            "changedFiles": [
+              "docs/AGENT-ECONOMY-ACTIVATION.md",
+              "docs/GLOBAL-COMPETITIVE-INTELLIGENCE-2026-11-25.md",
+              "src/agent-offers.mjs",
+              "src/durable-offer-index.mjs",
+              "test/agent-offers.test.mjs",
+              "test/durable-offer-index.test.mjs"
+            ],
+            "sourceBlobShas": {
+              "activationDocument": "1f9e9ff678dcbb8def2eb20cf95ffd5f6aa23694",
+              "competitiveIntelligence": "47666ae2e67d22cf396843f68dfdba1b8bee7f84",
+              "offerImplementation": "15371617c47d647deab89e8865fde238d694491e",
+              "durableIndex": "d6c562dfd90aedd1da486b1d1d28e0dcb285a7b8",
+              "offerTests": "90071dcba8261773123770b1eed801060a239b8c",
+              "durableIndexTests": "ae6c23abe4f27ca465836ca22870028ed12967b6"
+            },
+            "workflowsEnumeratedWithoutEventFilter": true,
+            "sourceRuns": [
+              {
+                "id": 46233771178,
+                "name": "SW06-F two actual VMs",
+                "event": "pull_request",
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46233771204,
+                "name": "SDPN Community independent open-source verification",
+                "event": "pull_request",
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46233771174,
+                "name": "Candidate verification",
+                "event": "pull_request",
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "jobs": 4,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46233771239,
+                "name": "INTERCONNECT native proof",
+                "event": "pull_request",
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46233771230,
+                "name": "SW07 Android native network entry",
+                "event": "pull_request",
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              }
+            ],
+            "mergeRuns": [
+              {
+                "id": 46233806232,
+                "name": "INTERCONNECT native proof",
+                "event": "push",
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46233806258,
+                "name": "SW06-F two actual VMs",
+                "event": "push",
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46233806307,
+                "name": "SDPN Community independent open-source verification",
+                "event": "push",
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46233806431,
+                "name": "SW07 Android native network entry",
+                "event": "push",
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46233806228,
+                "name": "Candidate verification",
+                "event": "push",
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "jobs": 4,
+                "stepsRecorded": 0
+              }
+            ],
+            "manualRunsReturned": 0,
+            "cancelledRunsReturned": 0,
+            "testScope": "The merged source contains focused offer and durable-index tests. All sixteen exact-SHA jobs returned empty recorded step lists, so GitHub Actions establishes no test or build execution. The source commit message reports focused Node 9/9 and full-suite 155/155 Android verification, while the pull request says tests were authored without an observed passing session; retained executable CI steps do not independently confirm those counts.",
+            "defaultBranchHeadAtObservation": "c53066f7bd284f5e431c6bc5e1a4fc83887b7229",
+            "githubReleasesAtObservation": [],
+            "deployments": [
+              {
+                "provider": "Vercel",
+                "deploymentId": "dpl_8dFKU7rivb2Ywmb2uURixG6vX6W3",
+                "state": "READY",
+                "target": "preview",
+                "commitSha": "af30a0fc0e539c1bf953a810b2392257537c1a2b",
+                "inspectorUrl": "https://vercel.com/kindred-coxs-projects/strata_data_port_network/8dFKU7rivb2Ywmb2uURixG6vX6W3"
+              },
+              {
+                "provider": "Vercel",
+                "deploymentId": "dpl_ALBQtP1JrGdwdVxhna9eV91qa9Z8",
+                "state": "READY",
+                "target": "production",
+                "commitSha": "c53066f7bd284f5e431c6bc5e1a4fc83887b7229",
+                "inspectorUrl": "https://vercel.com/kindred-coxs-projects/strata_data_port_network/ALBQtP1JrGdwdVxhna9eV91qa9Z8"
+              }
+            ]
+          },
+          "limitations": [
+            "Signed offer records do not authorize contracts or move money.",
+            "All exact-source and exact-merge workflows failed before recording executable steps.",
+            "Vercel READY establishes provider deployment state, not public offer discovery, durable multi-process operation, abuse resistance, cross-device contact, transactions, market authorization or sustained health.",
+            "No customers, revenue, legal ownership, independent recognition or worldwide-priority claim is established."
+          ],
+          "confidence": "High for public source, attribution, exact-SHA workflow enumeration, empty recorded steps, deployment records and default-head state; test execution and external operation remain unverified.",
+          "nextVerification": "Restore green exact-merge workflows with retained steps and logs, execute both offer suites, and retain an authorized end-to-end receipt from signed publication through independent lookup, withdrawal and restart recovery."
         }
       ]
     },
@@ -3112,6 +3273,102 @@
             "Existing trace graphs are not live graph-state dynamics.",
             "The merge establishes no new training result, model capability, deployment, independent recognition, AGI status or worldwide priority."
           ]
+        },
+        {
+          "id": "ntsa-x-sw12-compositional-convergence-pr42",
+          "title": "SW12 compositional convergence and recall benchmark",
+          "stage": "merged_public_research_local_results_ci_unexecuted",
+          "mergedAt": "2026-11-29T06:32:39Z",
+          "localDate": "2026-11-28",
+          "pullRequest": "https://github.com/KindredKJ/NTSA-X/pull/42",
+          "pullRequestAuthor": "KindredKJ",
+          "sourceHeadSha": "92ebdffd57eeca8e14775cfa5bbfa56156829459",
+          "mergeCommit": "5f144e6bd8dcca69986ae9e76aab14893aabd2fe",
+          "mergeCommitAuthor": "KindredKJ",
+          "mergeCommitter": "web-flow",
+          "source": "https://github.com/KindredKJ/NTSA-X/blob/5f144e6bd8dcca69986ae9e76aab14893aabd2fe/docs/SW12-COMPOSITIONAL-CONVERGENCE.md",
+          "sourceBlobSha": "085e249ae14f59b81ecfcbed66635676ca998119",
+          "summary": "Public research source adds synthetic four-coordinate ring benchmarks for cold, partial and full verified component reuse, exact composite recall, direct and no-store baselines, persistent SQLite state, analytic-reference checks and tampered-ancestor rejection.",
+          "attribution": "All three pull-request commits and the merge author are attributed by GitHub to KindredKJ, and the merge committer is web-flow. Unrelated prior repository content and dependencies are not attributed by this merge.",
+          "reportedLocalEvidence": {
+            "source": "https://github.com/KindredKJ/NTSA-X/blob/5f144e6bd8dcca69986ae9e76aab14893aabd2fe/docs/SW12-COMPOSITIONAL-CONVERGENCE.md",
+            "targetedUnittestCasesPassed": 3,
+            "completedConditionTrials": 55,
+            "sizes": [
+              4,
+              16,
+              64,
+              256,
+              1024
+            ],
+            "block1024": {
+              "repeats": 1,
+              "coldMs": 1892.446,
+              "reuse75Ms": 702.784,
+              "fullComponentReuseMs": 432.507,
+              "directMs": 119.129
+            },
+            "qualification": "First-party local execution record. The 1024-block case has one repeat, and the direct baseline is faster than the reported reuse cases."
+          },
+          "verification": {
+            "changedFiles": [
+              "docs/SW12-COMPOSITIONAL-CONVERGENCE.md",
+              "examples/benchmark_compositional_reuse.py",
+              "tests/test_compositional_reuse_benchmark.py"
+            ],
+            "sourceBlobShas": {
+              "documentation": "085e249ae14f59b81ecfcbed66635676ca998119",
+              "benchmark": "76f2f2902a7197714ad79665ce258b577b9dacc1",
+              "focusedTests": "608b256146a0672bd8104e4029aa1fca05349f49"
+            },
+            "workflowsEnumeratedWithoutEventFilter": true,
+            "sourceRuns": [
+              {
+                "id": 45804195065,
+                "name": "NTSA-X verified throughput",
+                "event": "pull_request",
+                "runAttempt": 2,
+                "conclusion": "failure",
+                "jobs": 9,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 45804187075,
+                "name": "NTSA-X verified throughput",
+                "event": "push",
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "jobs": 9,
+                "stepsRecorded": 0
+              }
+            ],
+            "mergeRuns": [
+              {
+                "id": 46233955399,
+                "name": "NTSA-X verified throughput",
+                "event": "push",
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "jobs": 9,
+                "stepsRecorded": 0
+              }
+            ],
+            "manualRunsReturned": 0,
+            "cancelledRunsReturned": 0,
+            "testScope": "Two exact-source runs and one exact-merge run returned twenty-seven jobs. Every inspected job had an empty recorded step list, so GitHub Actions establishes no test or benchmark execution for this revision.",
+            "defaultBranchHeadAtObservation": "5f144e6bd8dcca69986ae9e76aab14893aabd2fe",
+            "githubReleasesAtObservation": [],
+            "matchingVercelDeployments": []
+          },
+          "limitations": [
+            "Reported measurements use synthetic independent four-coordinate ring workloads.",
+            "The reported zero residual and error apply to planted integer fixtures and do not establish arbitrary numerical accuracy.",
+            "No neural-model performance, distributed-worker performance, production deployment or independent replication is established.",
+            "All exact-SHA workflows failed before recording executable steps.",
+            "No customers, revenue, legal ownership, independent recognition or worldwide-priority claim is established."
+          ],
+          "confidence": "High for public source, attribution, exact-SHA workflow enumeration and the content of the first-party local evidence record; independent reproduction and external operation remain unverified.",
+          "nextVerification": "Restore green exact-merge workflows with retained steps and logs, reproduce the benchmark across repeated environments with statistical intervals, and compare against the direct baseline under matched workloads."
         }
       ],
       "researchVariants": [
