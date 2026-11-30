@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "lastEditorialUpdate": "2026-11-28",
+  "lastEditorialUpdate": "2026-11-30",
   "person": {
     "name": "Kindred Jermaine Cox",
     "preferredName": "KJ",
@@ -4101,6 +4101,165 @@
             "No customers, revenue, token value or sale, legal ownership, independent recognition or worldwide priority is established."
           ],
           "nextVerificationAction": "Restore green exact-merge workflows with retained steps and logs, then separately verify any authorized public deployment or testnet receipt against published chain and contract addresses."
+        },
+        {
+          "id": "ai-crawl-lockfile-audit-pr38-pr39",
+          "title": "Reproducible npm lockfile and compatible toolchain security update",
+          "stage": "merged_public_lockfile_maintenance_hosted_ci_unexecuted",
+          "pullRequests": [
+            "https://github.com/KindredKJ/AI-Crawl/pull/38",
+            "https://github.com/KindredKJ/AI-Crawl/pull/39"
+          ],
+          "mergedAt": "2026-11-30T07:14:59Z",
+          "localDate": "2026-11-30",
+          "sourceShas": {
+            "reproducibleInstall": "e6b1eeb34ed9799ac669e6a457fe9fcccd81f32e",
+            "securityUpdate": "44b9a630d9dbaa08a92d9a6ee3682de7f255d1ed"
+          },
+          "mergeShas": {
+            "reproducibleInstall": "54205694b678897c6dae0a813941181276af8331",
+            "securityUpdate": "e3ab76651d186b543a3d647fa5158e8b31308e9a"
+          },
+          "source": "https://github.com/KindredKJ/AI-Crawl/blob/e3ab76651d186b543a3d647fa5158e8b31308e9a/package-lock.json",
+          "sourceBlobSha": "0ecc6e06ef7f15e5a51707b140bb2652c613526d",
+          "attribution": "GitHub attributes both pull requests, both source revisions and both merge authors to KindredKJ; both merge commits were committed by web-flow. Attribution covers the recorded lockfile maintenance, not dependency authorship or unrelated repository content.",
+          "changes": [
+            "PR #38 reconciles package-lock.json for reproducible npm installation without changing declared direct dependencies",
+            "PR #39 applies compatible lockfile security updates without changing declared direct dependencies",
+            "PR #39 publicly reports a production-only audit with zero findings and a full-audit reduction from two critical and seventeen high findings to one critical and eight high findings"
+          ],
+          "ciEvidence": {
+            "pr38": {
+              "sourceSha": "e6b1eeb34ed9799ac669e6a457fe9fcccd81f32e",
+              "sourceRuns": [
+                {
+                  "id": 46234681718,
+                  "event": "pull_request",
+                  "workflow": "Verify",
+                  "conclusion": "failure",
+                  "stepsRecorded": 0,
+                  "logStatus": "missing_blob"
+                },
+                {
+                  "id": 46234681732,
+                  "event": "pull_request",
+                  "workflow": "AI Crawl Economy and Mind Projection Verify",
+                  "conclusion": "failure",
+                  "stepsRecorded": 0,
+                  "logStatus": "missing_blob"
+                },
+                {
+                  "id": 46234681731,
+                  "event": "pull_request",
+                  "workflow": "AI Crawl Dependency Security Review",
+                  "conclusion": "failure",
+                  "stepsRecorded": 0,
+                  "logStatus": "missing_blob"
+                }
+              ],
+              "mergeSha": "54205694b678897c6dae0a813941181276af8331",
+              "mergeRuns": [
+                {
+                  "id": 46372244882,
+                  "event": "push",
+                  "workflow": "Verify",
+                  "conclusion": "failure",
+                  "stepsRecorded": 0,
+                  "logStatus": "missing_blob"
+                },
+                {
+                  "id": 46372244922,
+                  "event": "push",
+                  "workflow": "AI Crawl Dependency Security Review",
+                  "conclusion": "failure",
+                  "stepsRecorded": 0,
+                  "logStatus": "missing_blob"
+                },
+                {
+                  "id": 46372244832,
+                  "event": "push",
+                  "workflow": "AI Crawl Economy and Mind Projection Verify",
+                  "conclusion": "failure",
+                  "stepsRecorded": 0,
+                  "logStatus": "missing_blob"
+                }
+              ]
+            },
+            "pr39": {
+              "sourceSha": "44b9a630d9dbaa08a92d9a6ee3682de7f255d1ed",
+              "sourceRuns": [
+                {
+                  "id": 46234871329,
+                  "event": "pull_request",
+                  "workflow": "Verify",
+                  "conclusion": "failure",
+                  "stepsRecorded": 0
+                },
+                {
+                  "id": 46234871336,
+                  "event": "pull_request",
+                  "workflow": "AI Crawl Economy and Mind Projection Verify",
+                  "conclusion": "failure",
+                  "stepsRecorded": 0
+                }
+              ],
+              "mergeSha": "e3ab76651d186b543a3d647fa5158e8b31308e9a",
+              "mergeRuns": [
+                {
+                  "id": 46372269796,
+                  "event": "push",
+                  "workflow": "AI Crawl Dependency Security Review",
+                  "conclusion": "failure",
+                  "stepsRecorded": 0
+                },
+                {
+                  "id": 46372269806,
+                  "event": "push",
+                  "workflow": "AI Crawl Economy and Mind Projection Verify",
+                  "conclusion": "failure",
+                  "stepsRecorded": 0
+                },
+                {
+                  "id": 46372269942,
+                  "event": "push",
+                  "workflow": "Verify",
+                  "conclusion": "failure",
+                  "stepsRecorded": 0
+                },
+                {
+                  "id": 46372427418,
+                  "event": "dynamic",
+                  "workflow": "Dependabot grouped dependency refresh",
+                  "conclusion": "success",
+                  "scope": "Dependency update processing and pull-request refresh; no application tests, contract tests, build or audit"
+                },
+                {
+                  "id": 46372422497,
+                  "event": "dynamic",
+                  "workflow": "Dependabot @types/node refresh",
+                  "conclusion": "success",
+                  "scope": "Dependency update processing and pull-request creation; no application tests, contract tests, build or audit"
+                }
+              ]
+            },
+            "manualRunsReturned": 0,
+            "cancelledRunsReturned": 0,
+            "conclusion": "All hosted application verification and audit jobs for the exact source and merge SHAs failed before recording executable steps. Successful dynamic Dependabot jobs processed dependency pull requests only. Pull-request descriptions report local checks, but no retained hosted or local test logs establish those results."
+          },
+          "releaseEvidence": {
+            "defaultBranchHeadAtObservation": "e3ab76651d186b543a3d647fa5158e8b31308e9a",
+            "githubRelease": false,
+            "matchingVercelDeployment": false
+          },
+          "limitations": [
+            "The remaining author-reported full audit includes one critical and eight high development-toolchain findings, including a critical transitive tar advisory in the Capacitor 6 chain.",
+            "Author-reported local Node.js 22 install, TypeScript, unit, contract, source-contract, build and asset-smoke checks were not independently replayed from retained logs.",
+            "Production-only audit scope does not establish comprehensive application, development-toolchain or native-build security.",
+            "No completed Capacitor/Android migration, packaged Unreal or Android build, release, public deployment or externally observed launch is established.",
+            "No customers, revenue, legal ownership, independent recognition or worldwide-priority claim is established."
+          ],
+          "confidence": "High for public merge metadata, exact-SHA workflow inventories, job step counts, Dependabot log scope and absence of GitHub releases or matching Vercel deployments; local verification and audit results are author-reported.",
+          "nextVerification": "Restore green exact-merge Verify, economy/contract and dependency-security workflows with retained logs; repeat production-only and full audits; separately compile and package native targets."
         }
       ]
     }
