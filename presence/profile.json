@@ -4260,6 +4260,109 @@
           ],
           "confidence": "High for public merge metadata, exact-SHA workflow inventories, job step counts, Dependabot log scope and absence of GitHub releases or matching Vercel deployments; local verification and audit results are author-reported.",
           "nextVerification": "Restore green exact-merge Verify, economy/contract and dependency-security workflows with retained logs; repeat production-only and full audits; separately compile and package native targets."
+        },
+        {
+          "id": "ai-crawl-kinnull-native-opening-pr41",
+          "title": "KINNULL Awakening native Unreal entry point",
+          "stage": "merged_public_native_entry_source_validated",
+          "pullRequest": "https://github.com/KindredKJ/AI-Crawl/pull/41",
+          "mergedAt": "2026-11-30T15:19:28Z",
+          "localDate": "2026-11-30",
+          "sourceSha": "3da24ecda234697a5db2e4a2504a46b8cee17319",
+          "mergeSha": "cf20da88795c2c0ed4f65946cc866d46a922bac8",
+          "source": "https://github.com/KindredKJ/AI-Crawl/blob/cf20da88795c2c0ed4f65946cc866d46a922bac8/README.md",
+          "sourceBlobSha": "1712f433e24fe467b4e76b8da84cd97c507e40e1",
+          "attribution": "GitHub attributes all seven PR commits and the merge author to KindredKJ. GitHub records web-flow as the merge committer.",
+          "implemented": [
+            "Unreal Engine 5.8 editor bootstrap for the Awakening map, including a persistent PlayerStart when the map has none",
+            "Native game mode preserves existing player starts and provides a fallback when needed",
+            "Windows launcher for the existing Win64 packaging pipeline, with executable detection and SHA-256 output before launch",
+            "Static native-opening checks wired into GitHub Verify"
+          ],
+          "verification": {
+            "localSourceCheck": {
+              "command": "node scripts/check-native-opening.mjs",
+              "nodeVersion": "24.22.3",
+              "checkoutSha": "cf20da88795c2c0ed4f65946cc866d46a922bac8",
+              "blobHashesVerified": 10,
+              "conclusion": "success",
+              "scope": [
+                "Map and player-start wiring",
+                "Mission, inputs and camera declarations",
+                "Packaging commands and existing StrataCast signing and handoff source"
+              ]
+            },
+            "ci": {
+              "sourceRuns": [
+                {
+                  "id": 46448948438,
+                  "jobId": 141953867282,
+                  "event": "pull_request",
+                  "workflow": "AI Crawl Dependency Security Review",
+                  "conclusion": "failure",
+                  "stepsRecorded": 0,
+                  "logStatus": "missing_blob"
+                },
+                {
+                  "id": 46448948323,
+                  "jobId": 141953867024,
+                  "event": "pull_request",
+                  "workflow": "Verify",
+                  "conclusion": "failure",
+                  "stepsRecorded": 0,
+                  "logStatus": "missing_blob"
+                },
+                {
+                  "id": 46448948190,
+                  "jobId": 141953865954,
+                  "event": "pull_request",
+                  "workflow": "AI Crawl Economy and Mind Projection Verify",
+                  "conclusion": "failure",
+                  "stepsRecorded": 0,
+                  "logStatus": "missing_blob"
+                }
+              ],
+              "mergeRuns": [
+                {
+                  "id": 46448989193,
+                  "jobId": 141954012741,
+                  "event": "push",
+                  "workflow": "AI Crawl Dependency Security Review",
+                  "conclusion": "failure",
+                  "stepsRecorded": 0,
+                  "logStatus": "missing_blob"
+                },
+                {
+                  "id": 46448988997,
+                  "jobId": 141954011197,
+                  "event": "push",
+                  "workflow": "AI Crawl Economy and Mind Projection Verify",
+                  "conclusion": "failure",
+                  "stepsRecorded": 0,
+                  "logStatus": "missing_blob"
+                },
+                {
+                  "id": 46448988881,
+                  "jobId": 141954010770,
+                  "event": "push",
+                  "workflow": "Verify",
+                  "conclusion": "failure",
+                  "stepsRecorded": 0,
+                  "logStatus": "missing_blob"
+                }
+              ],
+              "manualRunsReturned": 0,
+              "cancelledRunsReturned": 0
+            }
+          },
+          "releaseEvidence": {
+            "defaultBranchHeadAtObservation": "cf20da88795c2c0ed4f65946cc866d46a922bac8",
+            "githubReleasesReturned": 0,
+            "matchingVercelDeploymentsReturned": 0
+          },
+          "limitations": [
+            "Unreal compilation, Windows cook and packaging, native device and controller playthrough, StrataCast install, and public release remain unverified."
+          ]
         }
       ]
     }
