@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "lastEditorialUpdate": "2026-11-30",
+  "lastEditorialUpdate": "2026-12-01",
   "person": {
     "name": "Kindred Jermaine Cox",
     "preferredName": "KJ",
@@ -3073,6 +3073,526 @@
           ],
           "confidence": "High for public source, attribution, exact-SHA workflow enumeration, empty recorded steps, deployment records and default-head state; test execution and external operation remain unverified.",
           "nextVerification": "Restore green exact-merge workflows with retained steps and logs, execute both offer suites, and retain an authorized end-to-end receipt from signed publication through independent lookup, withdrawal and restart recovery."
+        },
+        {
+          "id": "sdpn-zero-point-isolation-pr65",
+          "title": "Zero-Point offline reconstruction controls",
+          "stage": "merged_local_process_research_reproduced",
+          "pullRequest": "https://github.com/KindredKJ/strata-data-port-network/pull/65",
+          "mergedAt": "2026-12-01T08:08:52Z",
+          "localDate": "2026-12-01",
+          "sourceSha": "8bc0d1cf3e3450bad2d2b16fd208734460895918",
+          "mergeSha": "18f4b7f23b26006d4d930fd6ef29ad0969f06b57",
+          "source": "https://github.com/KindredKJ/strata-data-port-network/blob/18f4b7f23b26006d4d930fd6ef29ad0969f06b57/docs/zero-point-isolation-proof.md",
+          "sourceBlobSha": "032c3bb65bc4ef931a2ae5dae3367ade16610a85",
+          "attribution": "GitHub attributes all four PR commits and the merge author to KindredKJ. GitHub records web-flow as the merge committer.",
+          "verification": {
+            "local": {
+              "checkoutSha": "18f4b7f23b26006d4d930fd6ef29ad0969f06b57",
+              "nodeVersion": "24.22.3",
+              "gitBlobsVerified": 3,
+              "focusedTestsPassed": 4,
+              "focusedTestsFailed": 0,
+              "standaloneHarness": "passed",
+              "controls": [
+                {
+                  "condition": "Deterministic state specified by preinstalled code and seed",
+                  "stateBytes": 1048576,
+                  "matchingSha256": true,
+                  "runtimePayloadBytesBetweenPorts": 0
+                },
+                {
+                  "condition": "Private random 32-byte change withheld",
+                  "changedBytes": 32,
+                  "matchingSha256": false,
+                  "runtimePayloadBytesBetweenPorts": 0
+                },
+                {
+                  "condition": "Private change with an explicitly relayed XOR delta",
+                  "changedBytes": 32,
+                  "matchingSha256": true,
+                  "runtimeDeltaPayloadBytes": 32
+                }
+              ]
+            },
+            "ci": {
+              "sourceRuns": [
+                {
+                  "id": 46292209054,
+                  "workflow": "SDPN Community independent open-source verification",
+                  "event": "pull_request",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 141438112803,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46292209029,
+                  "workflow": "INTERCONNECT native proof",
+                  "event": "pull_request",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 141438112749,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46292209039,
+                  "workflow": "SW06-F two actual VMs",
+                  "event": "pull_request",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 141438112769,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46292209166,
+                  "workflow": "SW07 Android native network entry",
+                  "event": "pull_request",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 141438113275,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46292209211,
+                  "workflow": "Candidate verification",
+                  "event": "pull_request",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 141438113355,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    },
+                    {
+                      "id": 141438113572,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    },
+                    {
+                      "id": 141438113599,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    },
+                    {
+                      "id": 141438113665,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                }
+              ],
+              "mergeRuns": [
+                {
+                  "id": 46604316600,
+                  "workflow": "SW06-F two actual VMs",
+                  "event": "push",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142493102768,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46604316641,
+                  "workflow": "INTERCONNECT native proof",
+                  "event": "push",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142493103541,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46604316635,
+                  "workflow": "SDPN Community independent open-source verification",
+                  "event": "push",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142493102905,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46604316680,
+                  "workflow": "Candidate verification",
+                  "event": "push",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142493102794,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    },
+                    {
+                      "id": 142493103179,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    },
+                    {
+                      "id": 142493103205,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    },
+                    {
+                      "id": 142493103372,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46604316807,
+                  "workflow": "SW07 Android native network entry",
+                  "event": "push",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142493102993,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                }
+              ],
+              "manualRunsReturned": 0,
+              "cancelledRunsReturned": 0
+            }
+          },
+          "releaseEvidence": {
+            "githubReleasesReturned": 0,
+            "defaultBranchHeadAtObservation": "8b8cfd28dabf122f4d722ed58e399d2ac93e19e5",
+            "sourceDeployment": {
+              "id": "dpl_GdKrSqQhGNrjNymfkvpVwo85ahRv",
+              "state": "READY",
+              "environment": "preview",
+              "commitStatusSource": "https://github.com/KindredKJ/strata-data-port-network/commit/8bc0d1cf3e3450bad2d2b16fd208734460895918"
+            },
+            "mergeDeployment": {
+              "id": "dpl_21Q5V1Xz3X7uwyGYooW7C9PBMtnY",
+              "state": "READY",
+              "environment": "production",
+              "commitStatusSource": "https://github.com/KindredKJ/strata-data-port-network/commit/18f4b7f23b26006d4d930fd6ef29ad0969f06b57"
+            }
+          },
+          "limitations": [
+            "Both ports ran as local child processes on one host without network sockets. The preknown result relies on prior setup with shared code and a seed.",
+            "The XOR control counts the relayed delta payload only. Process arguments, harness overhead and initial setup are outside that count.",
+            "Two-device reconstruction, carrier-free transmission and live production use remain unverified. Vercel readiness pertains to the site revision."
+          ]
+        },
+        {
+          "id": "sdpn-orchestrator-topology-pr18",
+          "title": "Versioned orchestrator, recovery controls and StrataCast topology export",
+          "stage": "merged_local_implementation_candidate_tested",
+          "pullRequest": "https://github.com/KindredKJ/strata-data-port-network/pull/18",
+          "mergedAt": "2026-12-01T08:10:19Z",
+          "localDate": "2026-12-01",
+          "sourceSha": "d7451ea23cced27c3e52b690d88a15422401ff0f",
+          "mergeSha": "8b8cfd28dabf122f4d722ed58e399d2ac93e19e5",
+          "source": "https://github.com/KindredKJ/strata-data-port-network/blob/8b8cfd28dabf122f4d722ed58e399d2ac93e19e5/docs/ORCHESTRATOR-STRATACAST-INTEGRATION.md",
+          "sourceBlobSha": "5466050a9b4d670a166e74758d8d501e313c1810",
+          "attribution": "GitHub attributes all 23 PR commits and the merge author to KindredKJ. GitHub records web-flow as the merge committer.",
+          "implemented": [
+            "Single-writer orchestrator with consent and scope checks, hash-linked journaling and restart replay protection",
+            "Failover after a documented noncommitted refusal and retry blocking for indeterminate outcomes",
+            "Pinned schema compatibility checks and a local StrataCast topology-frame exporter that refuses to overwrite evidence",
+            "Ed25519 topology attestation tooling that binds a journal and frame to a bounded validity interval"
+          ],
+          "designSource": "https://github.com/KindredKJ/strata-data-port-network/blob/8b8cfd28dabf122f4d722ed58e399d2ac93e19e5/docs/architecture/zps-materializer-runtime-contract.md",
+          "verification": {
+            "local": {
+              "checkoutSha": "8b8cfd28dabf122f4d722ed58e399d2ac93e19e5",
+              "nodeVersion": "24.22.3",
+              "gitBlobsVerified": 14,
+              "focusedTestsPassed": 13,
+              "focusedTestsFailed": 0,
+              "scope": [
+                "Mocked orchestrator dispatch, refusal and restart paths",
+                "Schema compatibility",
+                "Local sanitized export and overwrite refusal",
+                "Ed25519 journal and frame binding"
+              ]
+            },
+            "ci": {
+              "sourceRuns": [
+                {
+                  "id": 46221323425,
+                  "workflow": "SDPN Community independent open-source verification",
+                  "event": "pull_request",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 141216448643,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46221323380,
+                  "workflow": "SW06-F two actual VMs",
+                  "event": "pull_request",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 141216448553,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46221323451,
+                  "workflow": "Candidate verification",
+                  "event": "pull_request",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 141216448758,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    },
+                    {
+                      "id": 141216448896,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    },
+                    {
+                      "id": 141216449022,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    },
+                    {
+                      "id": 141216449182,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46221323428,
+                  "workflow": "SDPN orchestrator continuous compatibility CI",
+                  "event": "pull_request",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 141216448861,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46221323430,
+                  "workflow": "INTERCONNECT native proof",
+                  "event": "pull_request",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 141216448635,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46221323433,
+                  "workflow": "SW07 Android native network entry",
+                  "event": "pull_request",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 141216448647,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                }
+              ],
+              "mergeRuns": [
+                {
+                  "id": 46604531386,
+                  "workflow": "SDPN Community independent open-source verification",
+                  "event": "push",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142493831213,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46604531393,
+                  "workflow": "Candidate verification",
+                  "event": "push",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142493831188,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    },
+                    {
+                      "id": 142493831550,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    },
+                    {
+                      "id": 142493831885,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    },
+                    {
+                      "id": 142493831899,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46604531370,
+                  "workflow": "INTERCONNECT native proof",
+                  "event": "push",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142493831143,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46604531350,
+                  "workflow": "SDPN orchestrator continuous compatibility CI",
+                  "event": "push",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142493831623,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46604531353,
+                  "workflow": "SW06-F two actual VMs",
+                  "event": "push",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142493830806,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46604531266,
+                  "workflow": "SW07 Android native network entry",
+                  "event": "push",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142493830908,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                }
+              ],
+              "manualRunsReturned": 0,
+              "cancelledRunsReturned": 0
+            },
+            "earlierCi": {
+              "sourceSha": "eb08806c1ceb8d77e68d122095440d0d58199eda",
+              "checkoutSha": "9d213f40109ebf46552a1ed377b2af4ca576fa95",
+              "successfulRuns": [
+                {
+                  "id": 39923533527,
+                  "workflow": "SDPN orchestrator continuous compatibility CI",
+                  "scope": "81 Node tests and local mocked dispatch measurement"
+                },
+                {
+                  "id": 39923533628,
+                  "workflow": "Candidate verification",
+                  "scope": "Windows launcher parsing, 81 Node tests, 60 Python tests and a single portable direct-pipe test"
+                },
+                {
+                  "id": 39923533513,
+                  "workflow": "SDPN Community independent open-source verification",
+                  "scope": "Three community package test groups with 5, 1 and 7 passes"
+                },
+                {
+                  "id": 39923533530,
+                  "workflow": "SW07 Android native network entry",
+                  "scope": "Native Android sender verification and a debug APK build"
+                }
+              ],
+              "cancelledRuns": [
+                {
+                  "id": 39923533579,
+                  "workflow": "SW06-F two actual VMs",
+                  "scope": "Reciprocal private-network transport step cancelled"
+                },
+                {
+                  "id": 39923533605,
+                  "workflow": "INTERCONNECT native proof",
+                  "scope": "Cancelled during setup before the native render proof"
+                }
+              ]
+            }
+          },
+          "releaseEvidence": {
+            "githubReleasesReturned": 0,
+            "defaultBranchHeadAtObservation": "8b8cfd28dabf122f4d722ed58e399d2ac93e19e5",
+            "sourceDeployment": {
+              "id": "dpl_DmTJ9wsRJea6NDCWo8vEfB5qWnJc",
+              "state": "READY",
+              "environment": "preview",
+              "commitStatusSource": "https://github.com/KindredKJ/strata-data-port-network/commit/d7451ea23cced27c3e52b690d88a15422401ff0f"
+            },
+            "mergeDeployment": {
+              "id": "dpl_28LQEnhNLeUrzc6rAQgdK75jS655",
+              "state": "READY",
+              "environment": "production",
+              "commitStatusSource": "https://github.com/KindredKJ/strata-data-port-network/commit/8b8cfd28dabf122f4d722ed58e399d2ac93e19e5"
+            }
+          },
+          "limitations": [
+            "The ZPS materializer runtime document describes proposed behavior.",
+            "Production Port Zero signatures, authenticated remote ingress, receiver-side durable deduplication, backup restoration and physical two-host operation remain unverified.",
+            "Vercel readiness pertains to the site revision. Live orchestrator operation and StrataCast consumption remain unverified."
+          ]
         }
       ]
     },
