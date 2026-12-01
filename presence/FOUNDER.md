@@ -384,6 +384,16 @@ A local run of the exact merge passed 13 focused tests covering mock dispatch, r
 
 The default branch was checked at the PR #18 merge, which has the PR #65 merge as its first parent. GitHub listed no release. Vercel marked PR #18's source preview and merge production site revisions ready. Authenticated remote ingress, physical two-host operation, live orchestration and StrataCast consumption remain unverified.
 
+### 2026-12-01 — SDPN G3TCONNECTED local subscriber provisioning candidate
+
+[SDPN PR #58](https://github.com/KindredKJ/strata-data-port-network/pull/58) merged to `main` as [`9dd7d480ced9acebb891ddb4c519aea45e76fb79`](https://github.com/KindredKJ/strata-data-port-network/commit/9dd7d480ced9acebb891ddb4c519aea45e76fb79) from [`0e767da948415ab7ec45591086bd5c6ffbd6f2e8`](https://github.com/KindredKJ/strata-data-port-network/commit/0e767da948415ab7ec45591086bd5c6ffbd6f2e8). GitHub attributes all 11 PR commits and the merge author to KindredKJ. GitHub records `web-flow` as the merge committer.
+
+The [G3TCONNECTED candidate](https://github.com/KindredKJ/strata-data-port-network/blob/9dd7d480ced9acebb891ddb4c519aea45e76fb79/docs/G3TCONNECTED-MVNO-CANDIDATE.md) adds a provider-neutral subscriber lifecycle, version-checked transitions, and a mock carrier. The [merged persistence code](https://github.com/KindredKJ/strata-data-port-network/blob/9dd7d480ced9acebb891ddb4c519aea45e76fb79/src/telecom/durable-provisioning.mjs) adds local file snapshots that preserve request identity and audit history across restarts, plus webhook signature checking and replay rejection. The carrier operations in the test suite use mock data and local files.
+
+A local run using six files verified against the exact merge passed all eight Node.js tests. They cover snapshot replay, idempotency, duplicate webhook rejection, mock carrier transitions, and invalid timestamp handling. The merge message separately reports 180 passing integration tests on Android. That full suite was outside this local rerun. Seven source PR workflows, one source push workflow, and six merge push workflows failed with zero steps across 20 jobs. Logs were unavailable. Neither SHA returned manual or cancelled runs. [Focused PR workflow](https://github.com/KindredKJ/strata-data-port-network/actions/runs/46606920246) · [Focused source push workflow](https://github.com/KindredKJ/strata-data-port-network/actions/runs/46606912104) · [Candidate merge workflow](https://github.com/KindredKJ/strata-data-port-network/actions/runs/46607167308)
+
+The default branch was at the merge when checked. GitHub listed no release. Vercel marked the preview and production site revisions ready. Live carrier access, real eSIM issuance, device activation, and production use of the provisioning module remain unverified.
+
 ### 2026-11-28 — NTSA-X SW12 compositional convergence and recall benchmark source
 
 [NTSA-X PR #42](https://github.com/KindredKJ/NTSA-X/pull/42) merged to `main` as [`5f144e6bd8dcca69986ae9e76aab14893aabd2fe`](https://github.com/KindredKJ/NTSA-X/commit/5f144e6bd8dcca69986ae9e76aab14893aabd2fe). All three pull-request commits and the merge author are attributed by GitHub to KindredKJ; the merge committer is `web-flow`. This attribution covers the recorded contribution and does not assign unrelated prior repository content or dependencies to KJ.
