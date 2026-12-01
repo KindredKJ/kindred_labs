@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "lastEditorialUpdate": "2026-11-22",
+  "lastEditorialUpdate": "2026-12-01",
   "person": {
     "name": "Kindred Jermaine Cox",
     "preferredName": "KJ",
@@ -146,6 +146,87 @@
             "No official held-out scorecard, genuine full-leaderboard result, independent reproduction, competition submission or global first-place result was established.",
             "The merge does not establish AGI, production deployment, customers, revenue, legal ownership or worldwide priority."
           ]
+        },
+        {
+          "id": "brainstem-native-dcml-continuum-pr16",
+          "title": "Native structured DCML cycles for the five-wing Continuum",
+          "stage": "merged_public_source_ci_unexecuted_runtime_unverified",
+          "mergedAt": "2026-11-29T06:48:04Z",
+          "localDate": "2026-11-28",
+          "pullRequest": "https://github.com/KindredKJ/kindred-brainstem/pull/16",
+          "pullRequestAuthor": "KindredKJ",
+          "sourceHeadSha": "8cbb9cae13606c79237023fc873dbde904a6f6c4",
+          "mergeCommit": "6e90b3ecbcec54bc830ca43add0d3f8f561f1c7d",
+          "mergeCommitAuthor": "KindredKJ",
+          "mergeCommitter": "web-flow",
+          "source": "https://github.com/KindredKJ/kindred-brainstem/blob/6e90b3ecbcec54bc830ca43add0d3f8f561f1c7d/docs/NATIVE_CONTINUUM_FIVE_WING_EXECUTION.md",
+          "sourceBlobSha": "1a42ee490c7baa11c7be42f4a29acadd372ffc5b",
+          "summary": "Public source exposes provider-independent native structured DCML cycles through the existing BRAINSTEM model and loopback runtime, including recall-before-perception, strategy selection, prediction, counterfactuals, persistent evidence and optimistic state revision across isolated sessions sharing one cognitive identity.",
+          "attribution": "All six pull-request commits and the merge author are attributed by GitHub to KindredKJ, and the merge committer is web-flow. Unrelated prior repository content and dependencies are not attributed by this merge.",
+          "verification": {
+            "changedFiles": [
+              "brainstem/model/core.py",
+              "brainstem/model/dcml.py",
+              "brainstem/runtime/app.py",
+              "brainstem/runtime/service.py",
+              "brainstem/runtime/store.py",
+              "docs/NATIVE_CONTINUUM_FIVE_WING_EXECUTION.md",
+              "tests/test_native_dcml_continuum.py"
+            ],
+            "sourceBlobShas": {
+              "modelCore": "d5a946f3877f817f4c0af3ce947590c3cf0f73e8",
+              "dcml": "887215b8a1caa5bcba4621c9d9d25d5ab5832a8c",
+              "runtimeApp": "679211fb833773e8b52fcd01510fdebbaac72737",
+              "runtimeService": "8a54c5ed550930d2abd3851ba5f9332c2217e267",
+              "runtimeStore": "f6eec6e42b19bb671010d5b307c457a8f7d1560f",
+              "documentation": "1a42ee490c7baa11c7be42f4a29acadd372ffc5b",
+              "focusedTests": "c58872d2fbc8fa3bac8a55997a4235370e231841"
+            },
+            "workflowsEnumeratedWithoutEventFilter": true,
+            "sourceRuns": [
+              {
+                "id": 46235074468,
+                "name": "BRAINSTEM Governed Runtime CI",
+                "event": "pull_request",
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              }
+            ],
+            "mergeRuns": [
+              {
+                "id": 46235111765,
+                "name": "BRAINSTEM Governed Runtime CI",
+                "event": "push",
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              }
+            ],
+            "manualRunsReturned": 0,
+            "cancelledRunsReturned": 0,
+            "testScope": "The merged source contains focused tests for native sessions, shared identity across five wings, persistent state, recall ordering, adapter isolation, truth labels, concurrent revision fencing and explanation of unevaluated cycles. Both exact-SHA Python jobs returned empty recorded step lists, so GitHub Actions establishes no test, build or runtime execution. The source commit message reports 10/10 focused and 88/88 full pytest passing on Android clean-main verification, which remains first-party commit-message evidence without retained executable CI steps.",
+            "defaultBranchHeadAtObservation": "6e90b3ecbcec54bc830ca43add0d3f8f561f1c7d",
+            "githubReleasesAtObservation": [],
+            "matchingVercelDeployments": []
+          },
+          "truthLabels": {
+            "inferenceMode": "native_structured_policy",
+            "languageGenerationPerformed": false,
+            "externalOutcomeVerified": false,
+            "learningStatus": "not_evaluated"
+          },
+          "limitations": [
+            "Native structured policy inference is distinct from open-ended English generation.",
+            "Predictions and counterfactuals are not verified real-world outcomes.",
+            "No model-weight training, live local model execution, production deployment or independent efficacy benchmark is established.",
+            "Both exact-SHA workflows failed before recording executable steps.",
+            "No customers, revenue, AGI, legal ownership, independent recognition or worldwide-priority claim is established."
+          ],
+          "confidence": "High for public source, attribution, explicit truth labels, exact-SHA workflow enumeration, empty recorded steps, release inventory and default-head state; test execution, live runtime behavior and external efficacy remain unverified.",
+          "nextVerification": "Restore green exact-merge CI with retained steps and logs, execute the focused and full suites, and retain a restart-spanning five-session receipt chain showing recall order, monotonic state revisions and externally evaluated outcomes."
         }
       ]
     },
@@ -2186,6 +2267,1605 @@
           ],
           "confidence": "High for public source, exact GitHub metadata, deployment identity and current HTTP reachability; interactive behavior and user outcomes remain unverified.",
           "nextVerification": "Run and retain a browser-level homepage package round trip, exercise all four panels and drag/drop validation, and add focused automated tests for the new interaction paths and retained technical links."
+        },
+        {
+          "id": "sdpn-interface-session-routing-pr5",
+          "title": "Ordered interactive-session routing source",
+          "stage": "merged_public_source_production_deployment_ci_unexecuted",
+          "mergedAt": "2026-11-28T18:12:48Z",
+          "localDate": "2026-11-28",
+          "pullRequest": "https://github.com/KindredKJ/strata-data-port-network/pull/5",
+          "pullRequestAuthor": "KindredKJ",
+          "sourceHeadSha": "993dd800a4dc099eb5740176fcd01c771031ba02",
+          "mergeCommit": "d7a0e9a3a656a547b341a89b983199a1f5bc583b",
+          "mergeCommitAuthor": "KindredKJ",
+          "mergeCommitter": "web-flow",
+          "source": "https://github.com/KindredKJ/strata-data-port-network/blob/d7a0e9a3a656a547b341a89b983199a1f5bc583b/docs/INTERFACE-SESSION-ROUTING.md",
+          "sourceBlobSha": "ecc2748e8cfe3bd8e6fa44facb39c0ddd0af987f",
+          "summary": "Public source adds deterministic interface-frame encoding and digesting, monotonic per-session/per-source sequencing, acknowledgement tracking, bounded backpressure and conservative REFERENCE, INTERACTIVE_BUFFERED and PORTABLE_BUFFERED route planning with executed=false.",
+          "attribution": "All eight pull-request commits and the merge author are attributed by GitHub to KindredKJ; the merge committer is web-flow. Unrelated prior repository content and dependencies are not attributed by this merge.",
+          "verification": {
+            "changedFiles": [
+              "docs/INTERFACE-SESSION-ROUTING.md",
+              "package.json",
+              "src/interface-session-routing.mjs",
+              "test/interface-session-routing.test.mjs",
+              "test/two-machine-proof-hardening.test.mjs"
+            ],
+            "workflowsEnumeratedWithoutEventFilter": true,
+            "sourceRuns": [
+              {
+                "id": 46174560618,
+                "name": "INTERCONNECT native proof",
+                "event": "pull_request",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46174560675,
+                "name": "SW06-F two actual VMs",
+                "event": "pull_request",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46174560671,
+                "name": "SW07 Android native network entry",
+                "event": "pull_request",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46174560654,
+                "name": "Candidate verification",
+                "event": "pull_request",
+                "conclusion": "failure",
+                "jobs": 4,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46174560630,
+                "name": "SDPN Community independent open-source verification",
+                "event": "pull_request",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              }
+            ],
+            "mergeRuns": [
+              {
+                "id": 46174612596,
+                "name": "Candidate verification",
+                "event": "push",
+                "conclusion": "failure",
+                "jobs": 4,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46174612583,
+                "name": "SW06-F two actual VMs",
+                "event": "push",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46174612581,
+                "name": "SDPN Community independent open-source verification",
+                "event": "push",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46174612645,
+                "name": "INTERCONNECT native proof",
+                "event": "push",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46174612631,
+                "name": "SW07 Android native network entry",
+                "event": "push",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              }
+            ],
+            "manualRunsReturned": 0,
+            "cancelledRunsReturned": 0,
+            "testScope": "The merged source declares eleven focused interface-routing tests and adjusts one existing session-expiry timing test. All sixteen exact-SHA jobs returned empty recorded step lists, so no test or build execution is established.",
+            "defaultBranchHeadAtObservation": "d7a0e9a3a656a547b341a89b983199a1f5bc583b",
+            "githubReleasesAtObservation": [],
+            "deployments": [
+              {
+                "provider": "Vercel",
+                "deploymentId": "dpl_AxnMnDia9XmDmz4tDGeZuye25dov",
+                "state": "READY",
+                "target": "preview",
+                "commitSha": "993dd800a4dc099eb5740176fcd01c771031ba02",
+                "inspectorUrl": "https://vercel.com/kindred-coxs-projects/strata_data_port_network/AxnMnDia9XmDmz4tDGeZuye25dov"
+              },
+              {
+                "provider": "Vercel",
+                "deploymentId": "dpl_FQP35JrWHP9Edd3kYuhLQun47P9T",
+                "state": "READY",
+                "target": "production",
+                "commitSha": "d7a0e9a3a656a547b341a89b983199a1f5bc583b",
+                "inspectorUrl": "https://vercel.com/kindred-coxs-projects/strata_data_port_network/FQP35JrWHP9Edd3kYuhLQun47P9T"
+              }
+            ]
+          },
+          "limitations": [
+            "The planner returns executed=false; route planning does not establish that bytes crossed a network.",
+            "All exact-source and exact-merge workflows failed before recording executable steps, so the focused tests and broader proof workflows are unverified for this revision.",
+            "Vercel READY establishes provider deployment state, not routing-module invocation, successful frame transport, two-host operation or sustained production health.",
+            "No customers, revenue, legal ownership, independent recognition or worldwide-priority claim is established."
+          ],
+          "confidence": "High for public source, attribution, exact-SHA workflow metadata, empty recorded steps, deployment records and default-head state; runtime transport remains unverified.",
+          "nextVerification": "Restore green exact-merge workflows with retained steps and logs, execute the focused routing suite, and retain a separately observable authorized two-endpoint frame exchange with ordering, acknowledgement and backpressure evidence."
+        },
+        {
+          "id": "sdpn-realtime-stream-control-pr6",
+          "title": "Realtime control, barge-in and stream-priority routing source",
+          "stage": "merged_public_source_production_deployment_ci_unexecuted",
+          "mergedAt": "2026-11-28T18:17:05Z",
+          "localDate": "2026-11-28",
+          "pullRequest": "https://github.com/KindredKJ/strata-data-port-network/pull/6",
+          "pullRequestAuthor": "KindredKJ",
+          "sourceHeadSha": "9c181b5471102ae9a8a9a3bb7297b16b65177f7f",
+          "mergeCommit": "7571523091b66ec38a20d26218ff57014260c9fd",
+          "mergeCommitAuthor": "KindredKJ",
+          "mergeCommitter": "web-flow",
+          "source": "https://github.com/KindredKJ/strata-data-port-network/blob/7571523091b66ec38a20d26218ff57014260c9fd/docs/REALTIME-STREAM-CONTROL.md",
+          "sourceBlobSha": "6e67e0547c99fc8141c2cff4428d94100d480be8",
+          "summary": "Public source adds bounded CONTROL, INTERACTIVE and STREAM priority lanes, control-window reserve, same-source ordering, priority scheduling and barge-in cancellation that reports dropped queued output while retaining executed=false route planning.",
+          "attribution": "GitHub returned ten pull-request commits, including four stacked interactive-routing foundation commits; all ten commits and the merge author are attributed to KindredKJ, and the merge committer is web-flow. Unrelated prior repository content and dependencies are not attributed by this merge.",
+          "verification": {
+            "changedFiles": [
+              "docs/REALTIME-STREAM-CONTROL.md",
+              "src/interface-session-routing.mjs",
+              "test/interface-session-routing.test.mjs"
+            ],
+            "sourceBlobShas": {
+              "documentation": "6e67e0547c99fc8141c2cff4428d94100d480be8",
+              "implementation": "42954c26d8780bed22cc4cba76a44770af7be984",
+              "focusedTests": "0045748d4a6d866952c5a089739e0f746b106ad4"
+            },
+            "workflowsEnumeratedWithoutEventFilter": true,
+            "sourceRuns": [],
+            "sourceRunObservation": "No workflow run was returned for the exact source SHA.",
+            "mergeRuns": [
+              {
+                "id": 46175017876,
+                "name": "SW07 Android native network entry",
+                "event": "push",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46175017928,
+                "name": "SDPN Community independent open-source verification",
+                "event": "push",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46175017932,
+                "name": "SW06-F two actual VMs",
+                "event": "push",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46175017855,
+                "name": "INTERCONNECT native proof",
+                "event": "push",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46175017868,
+                "name": "Candidate verification",
+                "event": "push",
+                "conclusion": "failure",
+                "jobs": 4,
+                "stepsRecorded": 0
+              }
+            ],
+            "manualRunsReturned": 0,
+            "cancelledRunsReturned": 0,
+            "testScope": "The merged focused file contains eighteen test declarations, seven extending the prior routing suite with saturation, bounded control reserve, priority scheduling, same-source ordering, barge-in dropping, queue eviction and route-class coverage. All eight exact-merge jobs returned empty recorded step lists, so no test or build execution is established.",
+            "defaultBranchHeadAtObservation": "7571523091b66ec38a20d26218ff57014260c9fd",
+            "githubReleasesAtObservation": [],
+            "deployments": [
+              {
+                "provider": "Vercel",
+                "deploymentId": "dpl_5APTHky9jKbXz4u2ceoUPSpnq3uM",
+                "state": "READY",
+                "target": "preview",
+                "commitSha": "9c181b5471102ae9a8a9a3bb7297b16b65177f7f",
+                "inspectorUrl": "https://vercel.com/kindred-coxs-projects/strata_data_port_network/5APTHky9jKbXz4u2ceoUPSpnq3uM"
+              },
+              {
+                "provider": "Vercel",
+                "deploymentId": "dpl_B4sBPyKUoCfsuxu5juRKKQFbbHgn",
+                "state": "READY",
+                "target": "production",
+                "commitSha": "7571523091b66ec38a20d26218ff57014260c9fd",
+                "inspectorUrl": "https://vercel.com/kindred-coxs-projects/strata_data_port_network/B4sBPyKUoCfsuxu5juRKKQFbbHgn"
+              }
+            ]
+          },
+          "limitations": [
+            "Planning remains executed=false; the merge does not establish network execution or zero latency.",
+            "No exact-source workflow run was returned, and all exact-merge workflows failed before recording executable steps.",
+            "Vercel READY establishes provider deployment state, not runtime priority behavior, successful interruption, frame transport, two-host operation or sustained production health.",
+            "No customers, revenue, legal ownership, independent recognition or worldwide-priority claim is established."
+          ],
+          "confidence": "High for public source, attribution, exact-SHA workflow enumeration, empty recorded steps, deployment records and default-head state; runtime transport and interruption behavior remain unverified.",
+          "nextVerification": "Restore green exact-merge workflows with retained steps and logs, execute the focused priority suite, and retain an authorized two-endpoint stream receipt where a saturated output lane is interrupted by a bounded control frame with ordering and drop evidence."
+        },
+        {
+          "id": "sdpn-production-capability-scheduler-pr7",
+          "title": "Bounded production-capability scheduler source",
+          "stage": "merged_public_source_production_deployment_ci_unexecuted",
+          "mergedAt": "2026-11-28T18:20:40Z",
+          "localDate": "2026-11-28",
+          "pullRequest": "https://github.com/KindredKJ/strata-data-port-network/pull/7",
+          "pullRequestAuthor": "KindredKJ",
+          "sourceHeadSha": "47c84255ca28fb31a0085c0b0d6c909a244a7c24",
+          "mergeCommit": "2c74ddb45dc4f470d0597db57cd506dde5f8c4d8",
+          "mergeCommitAuthor": "KindredKJ",
+          "mergeCommitter": "web-flow",
+          "source": "https://github.com/KindredKJ/strata-data-port-network/blob/2c74ddb45dc4f470d0597db57cd506dde5f8c4d8/docs/PRODUCTION-CAPABILITY-SCHEDULER.md",
+          "sourceBlobSha": "13039b19d94ea979aca8f374025a2004b832528a",
+          "summary": "Public source adds an authorized, capability-aware scheduler with bounded concurrency, normalized-load and least-surplus matching, proof-first priority, explicit E2–E5 approval, bounded queuing and idempotent reservation release while reporting executed=false.",
+          "attribution": "GitHub returned twelve pull-request commits, including seven stacked routing-foundation commits and five scheduler-specific commits; all twelve commits and the merge author are attributed to KindredKJ, and the merge committer is web-flow. Unrelated prior repository content and dependencies are not attributed by this merge.",
+          "verification": {
+            "changedFiles": [
+              "docs/PRODUCTION-CAPABILITY-SCHEDULER.md",
+              "package.json",
+              "src/production-capability-scheduler.mjs",
+              "test/production-capability-scheduler.test.mjs"
+            ],
+            "sourceBlobShas": {
+              "documentation": "13039b19d94ea979aca8f374025a2004b832528a",
+              "implementation": "5acc3662cfe27ce833c2848c7274ebcb8e369122",
+              "focusedTests": "389182ea4f6bffd7aa7b9f50de69ea482e3fb59d"
+            },
+            "workflowsEnumeratedWithoutEventFilter": true,
+            "sourceRuns": [
+              {
+                "id": 46175293638,
+                "name": "SDPN Community independent open-source verification",
+                "event": "pull_request",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46175293674,
+                "name": "SW06-F two actual VMs",
+                "event": "pull_request",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46175293663,
+                "name": "INTERCONNECT native proof",
+                "event": "pull_request",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46175293620,
+                "name": "Candidate verification",
+                "event": "pull_request",
+                "conclusion": "failure",
+                "jobs": 4,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46175293703,
+                "name": "SW07 Android native network entry",
+                "event": "pull_request",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              }
+            ],
+            "mergeRuns": [
+              {
+                "id": 46175343554,
+                "name": "Candidate verification",
+                "event": "push",
+                "conclusion": "failure",
+                "jobs": 4,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46175343468,
+                "name": "SW06-F two actual VMs",
+                "event": "push",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46175343488,
+                "name": "SW07 Android native network entry",
+                "event": "push",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46175343516,
+                "name": "SDPN Community independent open-source verification",
+                "event": "push",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46175343508,
+                "name": "INTERCONNECT native proof",
+                "event": "push",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              }
+            ],
+            "manualRunsReturned": 0,
+            "cancelledRunsReturned": 0,
+            "testScope": "The merged focused file contains twelve scheduler test declarations covering selection, approval, priority, reservation release, authorization types, inherited-key rejection, registry immutability, reserved capacity, queue ordering, ID validation, duplicate-task idempotency and queue bounds. All sixteen exact-SHA jobs returned empty recorded step lists, so no test or build execution is established.",
+            "defaultBranchHeadAtObservation": "2c74ddb45dc4f470d0597db57cd506dde5f8c4d8",
+            "githubReleasesAtObservation": [],
+            "deployments": [
+              {
+                "provider": "Vercel",
+                "deploymentId": "dpl_CV6s5iua4zHaFwVhRqpvf6LYryvU",
+                "state": "READY",
+                "target": "preview",
+                "commitSha": "47c84255ca28fb31a0085c0b0d6c909a244a7c24",
+                "inspectorUrl": "https://vercel.com/kindred-coxs-projects/strata_data_port_network/CV6s5iua4zHaFwVhRqpvf6LYryvU"
+              },
+              {
+                "provider": "Vercel",
+                "deploymentId": "dpl_B9Grvja1sios2uS9eFsiiEwSm4yC",
+                "state": "READY",
+                "target": "production",
+                "commitSha": "2c74ddb45dc4f470d0597db57cd506dde5f8c4d8",
+                "inspectorUrl": "https://vercel.com/kindred-coxs-projects/strata_data_port_network/B9Grvja1sios2uS9eFsiiEwSm4yC"
+              }
+            ]
+          },
+          "limitations": [
+            "The scheduler assigns work and returns executed=false; it does not establish task execution or completion.",
+            "All exact-source and exact-merge workflows failed before recording executable steps.",
+            "Vercel READY establishes provider deployment state, not worker operation, completed tasks, proof generation, workload scaling or sustained production health.",
+            "No customers, revenue, legal ownership, independent recognition or worldwide-priority claim is established."
+          ],
+          "confidence": "High for public source, attribution, exact-SHA workflow enumeration, empty recorded steps, deployment records and default-head state; worker execution and completion remain unverified.",
+          "nextVerification": "Restore green exact-merge workflows with retained steps and logs, execute the focused scheduler suite, and retain an authorized multi-worker receipt set linking reservations, releases, external task execution and independent completion proofs."
+        },
+        {
+          "id": "sdpn-verification-proof-scheduler-pr8",
+          "title": "Independent verification-proof scheduler source",
+          "stage": "merged_public_source_production_deployment_ci_unexecuted",
+          "mergedAt": "2026-11-28T18:24:05Z",
+          "localDate": "2026-11-28",
+          "pullRequest": "https://github.com/KindredKJ/strata-data-port-network/pull/8",
+          "pullRequestAuthor": "KindredKJ",
+          "sourceHeadSha": "2dbd6dc74e8a15b272efb9fcb5a9f64b4aebe98c",
+          "mergeCommit": "c7c365e625501c21abdaf1c5fa554d83e212056d",
+          "mergeCommitAuthor": "KindredKJ",
+          "mergeCommitter": "web-flow",
+          "source": "https://github.com/KindredKJ/strata-data-port-network/blob/c7c365e625501c21abdaf1c5fa554d83e212056d/docs/VERIFICATION-PROOF-SCHEDULER.md",
+          "sourceBlobSha": "875179a1279e510d7b9d5d36feeb5813b82b2823",
+          "summary": "Public source adds an isolated authorized verifier registry, exact gate-capability matching, bounded concurrency, normalized-load scheduling, required-before-advisory priority and reservation-bound release while retaining executed=false proof-assignment receipts.",
+          "attribution": "GitHub returned sixteen pull-request commits, including eleven stacked foundation commits and five verification-scheduler-specific commits; all sixteen commits and the merge author are attributed to KindredKJ, and the merge committer is web-flow. Unrelated prior repository content and dependencies are not attributed by this merge.",
+          "verification": {
+            "changedFiles": [
+              "docs/VERIFICATION-PROOF-SCHEDULER.md",
+              "package.json",
+              "src/verification-proof-scheduler.mjs",
+              "test/verification-proof-scheduler.test.mjs"
+            ],
+            "sourceBlobShas": {
+              "documentation": "875179a1279e510d7b9d5d36feeb5813b82b2823",
+              "implementation": "8adcc497e3f737ffc8e66adf8e7d1f48ec7d6166",
+              "focusedTests": "77af2ad3541b44762dffeb01f81ef0b759927836"
+            },
+            "workflowsEnumeratedWithoutEventFilter": true,
+            "sourceRuns": [
+              {
+                "id": 46175637033,
+                "name": "SW06-F two actual VMs",
+                "event": "pull_request",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46175637040,
+                "name": "INTERCONNECT native proof",
+                "event": "pull_request",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46175637165,
+                "name": "SW07 Android native network entry",
+                "event": "pull_request",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46175637113,
+                "name": "Candidate verification",
+                "event": "pull_request",
+                "conclusion": "failure",
+                "jobs": 4,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46175637045,
+                "name": "SDPN Community independent open-source verification",
+                "event": "pull_request",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              }
+            ],
+            "mergeRuns": [
+              {
+                "id": 46175655723,
+                "name": "SW06-F two actual VMs",
+                "event": "push",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46175655731,
+                "name": "SW07 Android native network entry",
+                "event": "push",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46175655740,
+                "name": "SDPN Community independent open-source verification",
+                "event": "push",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46175655727,
+                "name": "Candidate verification",
+                "event": "push",
+                "conclusion": "failure",
+                "jobs": 4,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46175655673,
+                "name": "INTERCONNECT native proof",
+                "event": "push",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              }
+            ],
+            "manualRunsReturned": 0,
+            "cancelledRunsReturned": 0,
+            "testScope": "The merged focused file contains twelve test declarations covering required-first ordering, gate capability, missing capability, bounded capacity, load selection, Boolean authorization, inherited-key rejection, detached registry snapshots, reserved required capacity, queue ordering, identifier validation and task-identity conflicts. All sixteen exact-SHA jobs returned empty recorded step lists, so no test or build execution is established.",
+            "defaultBranchHeadAtObservation": "c7c365e625501c21abdaf1c5fa554d83e212056d",
+            "githubReleasesAtObservation": [],
+            "deployments": [
+              {
+                "provider": "Vercel",
+                "deploymentId": "dpl_AgDf7owu8uhsVqYDxvSozfhCXYS1",
+                "state": "READY",
+                "target": "preview",
+                "commitSha": "2dbd6dc74e8a15b272efb9fcb5a9f64b4aebe98c",
+                "inspectorUrl": "https://vercel.com/kindred-coxs-projects/strata_data_port_network/AgDf7owu8uhsVqYDxvSozfhCXYS1"
+              },
+              {
+                "provider": "Vercel",
+                "deploymentId": "dpl_4cbqeTNqkWktXvoc9dbdt8oe19Qm",
+                "state": "READY",
+                "target": "production",
+                "commitSha": "c7c365e625501c21abdaf1c5fa554d83e212056d",
+                "inspectorUrl": "https://vercel.com/kindred-coxs-projects/strata_data_port_network/4cbqeTNqkWktXvoc9dbdt8oe19Qm"
+              }
+            ]
+          },
+          "limitations": [
+            "The scheduler assigns proof work and returns executed=false; it does not establish gate execution or a passing result.",
+            "All exact-source and exact-merge workflows failed before recording executable steps.",
+            "Vercel READY establishes provider deployment state, not verifier execution, passing gates, independent proofs, production isolation under load or sustained health.",
+            "No customers, revenue, legal ownership, independent recognition or worldwide-priority claim is established."
+          ],
+          "confidence": "High for public source, attribution, exact-SHA workflow enumeration, empty recorded steps, deployment records and default-head state; gate execution and proof results remain unverified.",
+          "nextVerification": "Restore green exact-merge workflows with retained steps and logs, execute the focused verification-scheduler suite, and retain a multi-verifier receipt chain linking assignment, reservation release, gate execution and independently checked proof results."
+        },
+        {
+          "id": "sdpn-repair-experiment-scheduler-pr9",
+          "title": "Bounded repair-experiment scheduler source",
+          "stage": "merged_public_source_production_deployment_ci_unexecuted",
+          "mergedAt": "2026-11-28T18:27:02Z",
+          "localDate": "2026-11-28",
+          "pullRequest": "https://github.com/KindredKJ/strata-data-port-network/pull/9",
+          "pullRequestAuthor": "KindredKJ",
+          "sourceHeadSha": "b0f5c2e6dfa78ff9cf08095ce3a574021526d178",
+          "mergeCommit": "9cacd9410c67594fa9a9d4f5bd6a0c9c15a7384c",
+          "mergeCommitAuthor": "KindredKJ",
+          "mergeCommitter": "web-flow",
+          "source": "https://github.com/KindredKJ/strata-data-port-network/blob/9cacd9410c67594fa9a9d4f5bd6a0c9c15a7384c/docs/REPAIR-EXPERIMENT-SCHEDULER.md",
+          "sourceBlobSha": "3354e8c638c6801dd0f6adeaa3e8897158f8b7d3",
+          "summary": "Public source adds an isolated E0/E1 repair-worker scheduler with deterministic phase priority, bounded capacity and queues, immutable attempt budgets, stale and duplicate-attempt rejection, reservation-bound release and independent full-verification handoff while retaining executed=false receipts.",
+          "attribution": "GitHub returned twenty pull-request commits, including fifteen stacked foundation commits and five repair-scheduler-specific commits; all twenty commits and the merge author are attributed to KindredKJ, and the merge committer is web-flow. Unrelated prior repository content and dependencies are not attributed by this merge.",
+          "verification": {
+            "changedFiles": [
+              "docs/REPAIR-EXPERIMENT-SCHEDULER.md",
+              "package.json",
+              "src/repair-experiment-scheduler.mjs",
+              "test/repair-experiment-scheduler.test.mjs"
+            ],
+            "sourceBlobShas": {
+              "documentation": "3354e8c638c6801dd0f6adeaa3e8897158f8b7d3",
+              "implementation": "a5cc5c8a5b388e4fb8f82513e48a1c0ba22b916f",
+              "focusedTests": "686476c740c22ba3fff4efaa48bd56591061fccf"
+            },
+            "workflowsEnumeratedWithoutEventFilter": true,
+            "sourceRuns": [],
+            "sourceRunObservation": "No workflow run was returned for the exact source SHA.",
+            "mergeRuns": [
+              {
+                "id": 46175927023,
+                "name": "SDPN Community independent open-source verification",
+                "event": "push",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46175927048,
+                "name": "SW07 Android native network entry",
+                "event": "push",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46175927042,
+                "name": "SW06-F two actual VMs",
+                "event": "push",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46175927047,
+                "name": "INTERCONNECT native proof",
+                "event": "push",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46175927039,
+                "name": "Candidate verification",
+                "event": "push",
+                "conclusion": "failure",
+                "jobs": 4,
+                "stepsRecorded": 0
+              }
+            ],
+            "manualRunsReturned": 0,
+            "cancelledRunsReturned": 0,
+            "testScope": "The merged focused file contains fourteen test declarations covering phase priority, E0/E1 admission, attempt budgets, stale attempts, bounded capacity, load selection, independent full-verification handoff, immutable ceilings, duplicate and pending attempt handling, reservation isolation, detached snapshots, Boolean authorization and identifier validation. All eight exact-merge jobs returned empty recorded step lists, so no test or build execution is established.",
+            "defaultBranchHeadAtObservation": "9cacd9410c67594fa9a9d4f5bd6a0c9c15a7384c",
+            "githubReleasesAtObservation": [],
+            "deployments": [
+              {
+                "provider": "Vercel",
+                "deploymentId": "dpl_58A74WzMMmWFwNwSdYdDk8FtJSQc",
+                "state": "READY",
+                "target": "preview",
+                "commitSha": "b0f5c2e6dfa78ff9cf08095ce3a574021526d178",
+                "inspectorUrl": "https://vercel.com/kindred-coxs-projects/strata_data_port_network/58A74WzMMmWFwNwSdYdDk8FtJSQc"
+              },
+              {
+                "provider": "Vercel",
+                "deploymentId": "dpl_2zQd8sa1HRf6uRohg2TLZAgGxAXA",
+                "state": "READY",
+                "target": "production",
+                "commitSha": "9cacd9410c67594fa9a9d4f5bd6a0c9c15a7384c",
+                "inspectorUrl": "https://vercel.com/kindred-coxs-projects/strata_data_port_network/2zQd8sa1HRf6uRohg2TLZAgGxAXA"
+              }
+            ]
+          },
+          "limitations": [
+            "The scheduler assigns repair experiments and returns executed=false; it does not establish that a repair ran, passed, merged, registered or deployed.",
+            "No exact-source workflow run was returned, and all exact-merge workflows failed before recording executable steps.",
+            "Vercel READY establishes provider deployment state, not repair execution, successful repair, independent verification, disposition outcomes or sustained health.",
+            "No customers, revenue, legal ownership, independent recognition or worldwide-priority claim is established."
+          ],
+          "confidence": "High for public source, attribution, exact-SHA workflow enumeration, empty recorded steps, deployment records and default-head state; repair execution and outcomes remain unverified.",
+          "nextVerification": "Restore green exact-merge workflows with retained steps and logs, execute the focused repair suite, and retain a bounded experiment receipt chain linking diagnosis, synthesis, staging, independent full verification and an authorized disposition."
+        },
+        {
+          "id": "sdpn-signed-agent-offers-pr62",
+          "title": "Signed commercial offers and durable local discovery source",
+          "stage": "merged_public_source_production_deployment_ci_unexecuted",
+          "mergedAt": "2026-11-29T06:30:43Z",
+          "localDate": "2026-11-28",
+          "pullRequest": "https://github.com/KindredKJ/strata-data-port-network/pull/62",
+          "pullRequestAuthor": "KindredKJ",
+          "sourceHeadSha": "af30a0fc0e539c1bf953a810b2392257537c1a2b",
+          "mergeCommit": "c53066f7bd284f5e431c6bc5e1a4fc83887b7229",
+          "mergeCommitAuthor": "KindredKJ",
+          "mergeCommitter": "web-flow",
+          "source": "https://github.com/KindredKJ/strata-data-port-network/blob/c53066f7bd284f5e431c6bc5e1a4fc83887b7229/docs/AGENT-ECONOMY-ACTIVATION.md",
+          "sourceBlobSha": "1f9e9ff678dcbb8def2eb20cf95ffd5f6aa23694",
+          "summary": "Public source adds Community-identity-bound signed commercial offers, bounded validation, revision and withdrawal controls, a process-local search index and a transactional SQLite-backed durable index with quotas and restart persistence. Broader economy activation layers remain planned.",
+          "attribution": "All seven pull-request commits and the merge author are attributed by GitHub to KindredKJ, and the merge committer is web-flow. Unrelated prior repository content and dependencies are not attributed by this merge.",
+          "verification": {
+            "changedFiles": [
+              "docs/AGENT-ECONOMY-ACTIVATION.md",
+              "docs/GLOBAL-COMPETITIVE-INTELLIGENCE-2026-11-25.md",
+              "src/agent-offers.mjs",
+              "src/durable-offer-index.mjs",
+              "test/agent-offers.test.mjs",
+              "test/durable-offer-index.test.mjs"
+            ],
+            "sourceBlobShas": {
+              "activationDocument": "1f9e9ff678dcbb8def2eb20cf95ffd5f6aa23694",
+              "competitiveIntelligence": "47666ae2e67d22cf396843f68dfdba1b8bee7f84",
+              "offerImplementation": "15371617c47d647deab89e8865fde238d694491e",
+              "durableIndex": "d6c562dfd90aedd1da486b1d1d28e0dcb285a7b8",
+              "offerTests": "90071dcba8261773123770b1eed801060a239b8c",
+              "durableIndexTests": "ae6c23abe4f27ca465836ca22870028ed12967b6"
+            },
+            "workflowsEnumeratedWithoutEventFilter": true,
+            "sourceRuns": [
+              {
+                "id": 46233771178,
+                "name": "SW06-F two actual VMs",
+                "event": "pull_request",
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46233771204,
+                "name": "SDPN Community independent open-source verification",
+                "event": "pull_request",
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46233771174,
+                "name": "Candidate verification",
+                "event": "pull_request",
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "jobs": 4,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46233771239,
+                "name": "INTERCONNECT native proof",
+                "event": "pull_request",
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46233771230,
+                "name": "SW07 Android native network entry",
+                "event": "pull_request",
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              }
+            ],
+            "mergeRuns": [
+              {
+                "id": 46233806232,
+                "name": "INTERCONNECT native proof",
+                "event": "push",
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46233806258,
+                "name": "SW06-F two actual VMs",
+                "event": "push",
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46233806307,
+                "name": "SDPN Community independent open-source verification",
+                "event": "push",
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46233806431,
+                "name": "SW07 Android native network entry",
+                "event": "push",
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46233806228,
+                "name": "Candidate verification",
+                "event": "push",
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "jobs": 4,
+                "stepsRecorded": 0
+              }
+            ],
+            "manualRunsReturned": 0,
+            "cancelledRunsReturned": 0,
+            "testScope": "The merged source contains focused offer and durable-index tests. All sixteen exact-SHA jobs returned empty recorded step lists, so GitHub Actions establishes no test or build execution. The source commit message reports focused Node 9/9 and full-suite 155/155 Android verification, while the pull request says tests were authored without an observed passing session; retained executable CI steps do not independently confirm those counts.",
+            "defaultBranchHeadAtObservation": "c53066f7bd284f5e431c6bc5e1a4fc83887b7229",
+            "githubReleasesAtObservation": [],
+            "deployments": [
+              {
+                "provider": "Vercel",
+                "deploymentId": "dpl_8dFKU7rivb2Ywmb2uURixG6vX6W3",
+                "state": "READY",
+                "target": "preview",
+                "commitSha": "af30a0fc0e539c1bf953a810b2392257537c1a2b",
+                "inspectorUrl": "https://vercel.com/kindred-coxs-projects/strata_data_port_network/8dFKU7rivb2Ywmb2uURixG6vX6W3"
+              },
+              {
+                "provider": "Vercel",
+                "deploymentId": "dpl_ALBQtP1JrGdwdVxhna9eV91qa9Z8",
+                "state": "READY",
+                "target": "production",
+                "commitSha": "c53066f7bd284f5e431c6bc5e1a4fc83887b7229",
+                "inspectorUrl": "https://vercel.com/kindred-coxs-projects/strata_data_port_network/ALBQtP1JrGdwdVxhna9eV91qa9Z8"
+              }
+            ]
+          },
+          "limitations": [
+            "Signed offer records do not authorize contracts or move money.",
+            "All exact-source and exact-merge workflows failed before recording executable steps.",
+            "Vercel READY establishes provider deployment state, not public offer discovery, durable multi-process operation, abuse resistance, cross-device contact, transactions, market authorization or sustained health.",
+            "No customers, revenue, legal ownership, independent recognition or worldwide-priority claim is established."
+          ],
+          "confidence": "High for public source, attribution, exact-SHA workflow enumeration, empty recorded steps, deployment records and default-head state; test execution and external operation remain unverified.",
+          "nextVerification": "Restore green exact-merge workflows with retained steps and logs, execute both offer suites, and retain an authorized end-to-end receipt from signed publication through independent lookup, withdrawal and restart recovery."
+        },
+        {
+          "id": "sdpn-zero-point-isolation-pr65",
+          "title": "Zero-Point offline reconstruction controls",
+          "stage": "merged_local_process_research_reproduced",
+          "pullRequest": "https://github.com/KindredKJ/strata-data-port-network/pull/65",
+          "mergedAt": "2026-12-01T08:08:52Z",
+          "localDate": "2026-12-01",
+          "sourceSha": "8bc0d1cf3e3450bad2d2b16fd208734460895918",
+          "mergeSha": "18f4b7f23b26006d4d930fd6ef29ad0969f06b57",
+          "source": "https://github.com/KindredKJ/strata-data-port-network/blob/18f4b7f23b26006d4d930fd6ef29ad0969f06b57/docs/zero-point-isolation-proof.md",
+          "sourceBlobSha": "032c3bb65bc4ef931a2ae5dae3367ade16610a85",
+          "attribution": "GitHub attributes all four PR commits and the merge author to KindredKJ. GitHub records web-flow as the merge committer.",
+          "verification": {
+            "local": {
+              "checkoutSha": "18f4b7f23b26006d4d930fd6ef29ad0969f06b57",
+              "nodeVersion": "24.22.3",
+              "gitBlobsVerified": 3,
+              "focusedTestsPassed": 4,
+              "focusedTestsFailed": 0,
+              "standaloneHarness": "passed",
+              "controls": [
+                {
+                  "condition": "Deterministic state specified by preinstalled code and seed",
+                  "stateBytes": 1048576,
+                  "matchingSha256": true,
+                  "runtimePayloadBytesBetweenPorts": 0
+                },
+                {
+                  "condition": "Private random 32-byte change withheld",
+                  "changedBytes": 32,
+                  "matchingSha256": false,
+                  "runtimePayloadBytesBetweenPorts": 0
+                },
+                {
+                  "condition": "Private change with an explicitly relayed XOR delta",
+                  "changedBytes": 32,
+                  "matchingSha256": true,
+                  "runtimeDeltaPayloadBytes": 32
+                }
+              ]
+            },
+            "ci": {
+              "sourceRuns": [
+                {
+                  "id": 46292209054,
+                  "workflow": "SDPN Community independent open-source verification",
+                  "event": "pull_request",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 141438112803,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46292209029,
+                  "workflow": "INTERCONNECT native proof",
+                  "event": "pull_request",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 141438112749,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46292209039,
+                  "workflow": "SW06-F two actual VMs",
+                  "event": "pull_request",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 141438112769,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46292209166,
+                  "workflow": "SW07 Android native network entry",
+                  "event": "pull_request",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 141438113275,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46292209211,
+                  "workflow": "Candidate verification",
+                  "event": "pull_request",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 141438113355,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    },
+                    {
+                      "id": 141438113572,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    },
+                    {
+                      "id": 141438113599,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    },
+                    {
+                      "id": 141438113665,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                }
+              ],
+              "mergeRuns": [
+                {
+                  "id": 46604316600,
+                  "workflow": "SW06-F two actual VMs",
+                  "event": "push",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142493102768,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46604316641,
+                  "workflow": "INTERCONNECT native proof",
+                  "event": "push",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142493103541,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46604316635,
+                  "workflow": "SDPN Community independent open-source verification",
+                  "event": "push",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142493102905,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46604316680,
+                  "workflow": "Candidate verification",
+                  "event": "push",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142493102794,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    },
+                    {
+                      "id": 142493103179,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    },
+                    {
+                      "id": 142493103205,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    },
+                    {
+                      "id": 142493103372,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46604316807,
+                  "workflow": "SW07 Android native network entry",
+                  "event": "push",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142493102993,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                }
+              ],
+              "manualRunsReturned": 0,
+              "cancelledRunsReturned": 0
+            }
+          },
+          "releaseEvidence": {
+            "githubReleasesReturned": 0,
+            "defaultBranchHeadAtObservation": "8b8cfd28dabf122f4d722ed58e399d2ac93e19e5",
+            "sourceDeployment": {
+              "id": "dpl_GdKrSqQhGNrjNymfkvpVwo85ahRv",
+              "state": "READY",
+              "environment": "preview",
+              "commitStatusSource": "https://github.com/KindredKJ/strata-data-port-network/commit/8bc0d1cf3e3450bad2d2b16fd208734460895918"
+            },
+            "mergeDeployment": {
+              "id": "dpl_21Q5V1Xz3X7uwyGYooW7C9PBMtnY",
+              "state": "READY",
+              "environment": "production",
+              "commitStatusSource": "https://github.com/KindredKJ/strata-data-port-network/commit/18f4b7f23b26006d4d930fd6ef29ad0969f06b57"
+            }
+          },
+          "limitations": [
+            "Both ports ran as local child processes on one host without network sockets. The preknown result relies on prior setup with shared code and a seed.",
+            "The XOR control counts the relayed delta payload only. Process arguments, harness overhead and initial setup are outside that count.",
+            "Two-device reconstruction, carrier-free transmission and live production use remain unverified. Vercel readiness pertains to the site revision."
+          ]
+        },
+        {
+          "id": "sdpn-orchestrator-topology-pr18",
+          "title": "Versioned orchestrator, recovery controls and StrataCast topology export",
+          "stage": "merged_local_implementation_candidate_tested",
+          "pullRequest": "https://github.com/KindredKJ/strata-data-port-network/pull/18",
+          "mergedAt": "2026-12-01T08:10:19Z",
+          "localDate": "2026-12-01",
+          "sourceSha": "d7451ea23cced27c3e52b690d88a15422401ff0f",
+          "mergeSha": "8b8cfd28dabf122f4d722ed58e399d2ac93e19e5",
+          "source": "https://github.com/KindredKJ/strata-data-port-network/blob/8b8cfd28dabf122f4d722ed58e399d2ac93e19e5/docs/ORCHESTRATOR-STRATACAST-INTEGRATION.md",
+          "sourceBlobSha": "5466050a9b4d670a166e74758d8d501e313c1810",
+          "attribution": "GitHub attributes all 23 PR commits and the merge author to KindredKJ. GitHub records web-flow as the merge committer.",
+          "implemented": [
+            "Single-writer orchestrator with consent and scope checks, hash-linked journaling and restart replay protection",
+            "Failover after a documented noncommitted refusal and retry blocking for indeterminate outcomes",
+            "Pinned schema compatibility checks and a local StrataCast topology-frame exporter that refuses to overwrite evidence",
+            "Ed25519 topology attestation tooling that binds a journal and frame to a bounded validity interval"
+          ],
+          "designSource": "https://github.com/KindredKJ/strata-data-port-network/blob/8b8cfd28dabf122f4d722ed58e399d2ac93e19e5/docs/architecture/zps-materializer-runtime-contract.md",
+          "verification": {
+            "local": {
+              "checkoutSha": "8b8cfd28dabf122f4d722ed58e399d2ac93e19e5",
+              "nodeVersion": "24.22.3",
+              "gitBlobsVerified": 14,
+              "focusedTestsPassed": 13,
+              "focusedTestsFailed": 0,
+              "scope": [
+                "Mocked orchestrator dispatch, refusal and restart paths",
+                "Schema compatibility",
+                "Local sanitized export and overwrite refusal",
+                "Ed25519 journal and frame binding"
+              ]
+            },
+            "ci": {
+              "sourceRuns": [
+                {
+                  "id": 46221323425,
+                  "workflow": "SDPN Community independent open-source verification",
+                  "event": "pull_request",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 141216448643,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46221323380,
+                  "workflow": "SW06-F two actual VMs",
+                  "event": "pull_request",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 141216448553,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46221323451,
+                  "workflow": "Candidate verification",
+                  "event": "pull_request",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 141216448758,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    },
+                    {
+                      "id": 141216448896,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    },
+                    {
+                      "id": 141216449022,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    },
+                    {
+                      "id": 141216449182,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46221323428,
+                  "workflow": "SDPN orchestrator continuous compatibility CI",
+                  "event": "pull_request",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 141216448861,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46221323430,
+                  "workflow": "INTERCONNECT native proof",
+                  "event": "pull_request",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 141216448635,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46221323433,
+                  "workflow": "SW07 Android native network entry",
+                  "event": "pull_request",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 141216448647,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                }
+              ],
+              "mergeRuns": [
+                {
+                  "id": 46604531386,
+                  "workflow": "SDPN Community independent open-source verification",
+                  "event": "push",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142493831213,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46604531393,
+                  "workflow": "Candidate verification",
+                  "event": "push",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142493831188,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    },
+                    {
+                      "id": 142493831550,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    },
+                    {
+                      "id": 142493831885,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    },
+                    {
+                      "id": 142493831899,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46604531370,
+                  "workflow": "INTERCONNECT native proof",
+                  "event": "push",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142493831143,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46604531350,
+                  "workflow": "SDPN orchestrator continuous compatibility CI",
+                  "event": "push",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142493831623,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46604531353,
+                  "workflow": "SW06-F two actual VMs",
+                  "event": "push",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142493830806,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46604531266,
+                  "workflow": "SW07 Android native network entry",
+                  "event": "push",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142493830908,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                }
+              ],
+              "manualRunsReturned": 0,
+              "cancelledRunsReturned": 0
+            },
+            "earlierCi": {
+              "sourceSha": "eb08806c1ceb8d77e68d122095440d0d58199eda",
+              "checkoutSha": "9d213f40109ebf46552a1ed377b2af4ca576fa95",
+              "successfulRuns": [
+                {
+                  "id": 39923533527,
+                  "workflow": "SDPN orchestrator continuous compatibility CI",
+                  "scope": "81 Node tests and local mocked dispatch measurement"
+                },
+                {
+                  "id": 39923533628,
+                  "workflow": "Candidate verification",
+                  "scope": "Windows launcher parsing, 81 Node tests, 60 Python tests and a single portable direct-pipe test"
+                },
+                {
+                  "id": 39923533513,
+                  "workflow": "SDPN Community independent open-source verification",
+                  "scope": "Three community package test groups with 5, 1 and 7 passes"
+                },
+                {
+                  "id": 39923533530,
+                  "workflow": "SW07 Android native network entry",
+                  "scope": "Native Android sender verification and a debug APK build"
+                }
+              ],
+              "cancelledRuns": [
+                {
+                  "id": 39923533579,
+                  "workflow": "SW06-F two actual VMs",
+                  "scope": "Reciprocal private-network transport step cancelled"
+                },
+                {
+                  "id": 39923533605,
+                  "workflow": "INTERCONNECT native proof",
+                  "scope": "Cancelled during setup before the native render proof"
+                }
+              ]
+            }
+          },
+          "releaseEvidence": {
+            "githubReleasesReturned": 0,
+            "defaultBranchHeadAtObservation": "8b8cfd28dabf122f4d722ed58e399d2ac93e19e5",
+            "sourceDeployment": {
+              "id": "dpl_DmTJ9wsRJea6NDCWo8vEfB5qWnJc",
+              "state": "READY",
+              "environment": "preview",
+              "commitStatusSource": "https://github.com/KindredKJ/strata-data-port-network/commit/d7451ea23cced27c3e52b690d88a15422401ff0f"
+            },
+            "mergeDeployment": {
+              "id": "dpl_28LQEnhNLeUrzc6rAQgdK75jS655",
+              "state": "READY",
+              "environment": "production",
+              "commitStatusSource": "https://github.com/KindredKJ/strata-data-port-network/commit/8b8cfd28dabf122f4d722ed58e399d2ac93e19e5"
+            }
+          },
+          "limitations": [
+            "The ZPS materializer runtime document describes proposed behavior.",
+            "Production Port Zero signatures, authenticated remote ingress, receiver-side durable deduplication, backup restoration and physical two-host operation remain unverified.",
+            "Vercel readiness pertains to the site revision. Live orchestrator operation and StrataCast consumption remain unverified."
+          ]
+        },
+        {
+          "id": "sdpn-g3tconnected-provisioning-pr58",
+          "title": "G3TCONNECTED local subscriber provisioning candidate",
+          "stage": "merged_local_mock_provisioning_tested",
+          "pullRequest": "https://github.com/KindredKJ/strata-data-port-network/pull/58",
+          "mergedAt": "2026-12-01T08:27:49Z",
+          "localDate": "2026-12-01",
+          "sourceSha": "0e767da948415ab7ec45591086bd5c6ffbd6f2e8",
+          "mergeSha": "9dd7d480ced9acebb891ddb4c519aea45e76fb79",
+          "source": "https://github.com/KindredKJ/strata-data-port-network/blob/9dd7d480ced9acebb891ddb4c519aea45e76fb79/docs/G3TCONNECTED-MVNO-CANDIDATE.md",
+          "sourceBlobSha": "b6105b90e361b55c34f2d03cfaa263cfe4228b5f",
+          "implementationSource": "https://github.com/KindredKJ/strata-data-port-network/blob/9dd7d480ced9acebb891ddb4c519aea45e76fb79/src/telecom/durable-provisioning.mjs",
+          "attribution": "GitHub attributes all 11 PR commits and the merge author to KindredKJ. GitHub records web-flow as the merge committer.",
+          "implemented": [
+            "Version-checked provider-neutral subscriber lifecycle and mock carrier",
+            "Local file snapshots with deterministic restart replay, persistent request IDs and audit timestamps",
+            "Webhook signature validation and replay rejection in local persistence"
+          ],
+          "verification": {
+            "local": {
+              "checkoutSha": "9dd7d480ced9acebb891ddb4c519aea45e76fb79",
+              "nodeVersion": "24.22.3",
+              "gitBlobsVerified": 6,
+              "focusedTestsPassed": 8,
+              "focusedTestsFailed": 0,
+              "scope": "Local snapshots, lifecycle and mock carrier, webhook replay protection, and timestamp validation"
+            },
+            "authorReportedAndroidIntegration": {
+              "source": "https://github.com/KindredKJ/strata-data-port-network/commit/9dd7d480ced9acebb891ddb4c519aea45e76fb79",
+              "treeSha": "aed093cce5c7302a5396250d2e0a6afba010840d",
+              "testsPassed": 180,
+              "independentlyReplayed": false
+            },
+            "ci": {
+              "sourceRuns": [
+                {
+                  "id": 46606920247,
+                  "event": "pull_request",
+                  "workflow": "SW07 Android native network entry",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142501928818,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46606920291,
+                  "event": "pull_request",
+                  "workflow": "INTERCONNECT native proof",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142501929383,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46606920694,
+                  "event": "pull_request",
+                  "workflow": "SW06-F two actual VMs",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142501930303,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46606920223,
+                  "event": "pull_request",
+                  "workflow": "Candidate verification",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142501928996,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    },
+                    {
+                      "id": 142501929344,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    },
+                    {
+                      "id": 142501929406,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    },
+                    {
+                      "id": 142501929637,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46606920218,
+                  "event": "pull_request",
+                  "workflow": "SDPN orchestrator continuous compatibility CI",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142501930135,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46606920246,
+                  "event": "pull_request",
+                  "workflow": "G3TCONNECTED provisioning candidate",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142501929148,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46606920372,
+                  "event": "pull_request",
+                  "workflow": "SDPN Community independent open-source verification",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142501929749,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46606912104,
+                  "event": "push",
+                  "workflow": "G3TCONNECTED provisioning candidate",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142501902441,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                }
+              ],
+              "mergeRuns": [
+                {
+                  "id": 46607167274,
+                  "event": "push",
+                  "workflow": "SDPN orchestrator continuous compatibility CI",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142502769867,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46607167485,
+                  "event": "push",
+                  "workflow": "INTERCONNECT native proof",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142502770497,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46607167381,
+                  "event": "push",
+                  "workflow": "SW07 Android native network entry",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142502770350,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46607167303,
+                  "event": "push",
+                  "workflow": "SW06-F two actual VMs",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142502770039,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46607167534,
+                  "event": "push",
+                  "workflow": "SDPN Community independent open-source verification",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142502770500,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46607167308,
+                  "event": "push",
+                  "workflow": "Candidate verification",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142502770014,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    },
+                    {
+                      "id": 142502770511,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    },
+                    {
+                      "id": 142502770537,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    },
+                    {
+                      "id": 142502770662,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                }
+              ],
+              "manualRunsReturned": 0,
+              "cancelledRunsReturned": 0
+            }
+          },
+          "releaseEvidence": {
+            "defaultBranchHeadAtObservation": "9dd7d480ced9acebb891ddb4c519aea45e76fb79",
+            "githubReleasesReturned": 0,
+            "sourceDeployment": {
+              "id": "dpl_DeXStNS4CNAu2q7UqQwcRpysiXxk",
+              "state": "READY",
+              "environment": "preview"
+            },
+            "mergeDeployment": {
+              "id": "dpl_B29e6bu4PzfDAPxNNZRk8YV54EBD",
+              "state": "READY",
+              "environment": "production"
+            }
+          },
+          "limitations": [
+            "The persistence and carrier checks used local files and a mock adapter.",
+            "Live carrier access, real eSIM issuance, device activation and production operation of the provisioning module remain unverified."
+          ]
         }
       ]
     },
@@ -2467,6 +4147,102 @@
             "Existing trace graphs are not live graph-state dynamics.",
             "The merge establishes no new training result, model capability, deployment, independent recognition, AGI status or worldwide priority."
           ]
+        },
+        {
+          "id": "ntsa-x-sw12-compositional-convergence-pr42",
+          "title": "SW12 compositional convergence and recall benchmark",
+          "stage": "merged_public_research_local_results_ci_unexecuted",
+          "mergedAt": "2026-11-29T06:32:39Z",
+          "localDate": "2026-11-28",
+          "pullRequest": "https://github.com/KindredKJ/NTSA-X/pull/42",
+          "pullRequestAuthor": "KindredKJ",
+          "sourceHeadSha": "92ebdffd57eeca8e14775cfa5bbfa56156829459",
+          "mergeCommit": "5f144e6bd8dcca69986ae9e76aab14893aabd2fe",
+          "mergeCommitAuthor": "KindredKJ",
+          "mergeCommitter": "web-flow",
+          "source": "https://github.com/KindredKJ/NTSA-X/blob/5f144e6bd8dcca69986ae9e76aab14893aabd2fe/docs/SW12-COMPOSITIONAL-CONVERGENCE.md",
+          "sourceBlobSha": "085e249ae14f59b81ecfcbed66635676ca998119",
+          "summary": "Public research source adds synthetic four-coordinate ring benchmarks for cold, partial and full verified component reuse, exact composite recall, direct and no-store baselines, persistent SQLite state, analytic-reference checks and tampered-ancestor rejection.",
+          "attribution": "All three pull-request commits and the merge author are attributed by GitHub to KindredKJ, and the merge committer is web-flow. Unrelated prior repository content and dependencies are not attributed by this merge.",
+          "reportedLocalEvidence": {
+            "source": "https://github.com/KindredKJ/NTSA-X/blob/5f144e6bd8dcca69986ae9e76aab14893aabd2fe/docs/SW12-COMPOSITIONAL-CONVERGENCE.md",
+            "targetedUnittestCasesPassed": 3,
+            "completedConditionTrials": 55,
+            "sizes": [
+              4,
+              16,
+              64,
+              256,
+              1024
+            ],
+            "block1024": {
+              "repeats": 1,
+              "coldMs": 1892.446,
+              "reuse75Ms": 702.784,
+              "fullComponentReuseMs": 432.507,
+              "directMs": 119.129
+            },
+            "qualification": "First-party local execution record. The 1024-block case has one repeat, and the direct baseline is faster than the reported reuse cases."
+          },
+          "verification": {
+            "changedFiles": [
+              "docs/SW12-COMPOSITIONAL-CONVERGENCE.md",
+              "examples/benchmark_compositional_reuse.py",
+              "tests/test_compositional_reuse_benchmark.py"
+            ],
+            "sourceBlobShas": {
+              "documentation": "085e249ae14f59b81ecfcbed66635676ca998119",
+              "benchmark": "76f2f2902a7197714ad79665ce258b577b9dacc1",
+              "focusedTests": "608b256146a0672bd8104e4029aa1fca05349f49"
+            },
+            "workflowsEnumeratedWithoutEventFilter": true,
+            "sourceRuns": [
+              {
+                "id": 45804195065,
+                "name": "NTSA-X verified throughput",
+                "event": "pull_request",
+                "runAttempt": 2,
+                "conclusion": "failure",
+                "jobs": 9,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 45804187075,
+                "name": "NTSA-X verified throughput",
+                "event": "push",
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "jobs": 9,
+                "stepsRecorded": 0
+              }
+            ],
+            "mergeRuns": [
+              {
+                "id": 46233955399,
+                "name": "NTSA-X verified throughput",
+                "event": "push",
+                "runAttempt": 1,
+                "conclusion": "failure",
+                "jobs": 9,
+                "stepsRecorded": 0
+              }
+            ],
+            "manualRunsReturned": 0,
+            "cancelledRunsReturned": 0,
+            "testScope": "Two exact-source runs and one exact-merge run returned twenty-seven jobs. Every inspected job had an empty recorded step list, so GitHub Actions establishes no test or benchmark execution for this revision.",
+            "defaultBranchHeadAtObservation": "5f144e6bd8dcca69986ae9e76aab14893aabd2fe",
+            "githubReleasesAtObservation": [],
+            "matchingVercelDeployments": []
+          },
+          "limitations": [
+            "Reported measurements use synthetic independent four-coordinate ring workloads.",
+            "The reported zero residual and error apply to planted integer fixtures and do not establish arbitrary numerical accuracy.",
+            "No neural-model performance, distributed-worker performance, production deployment or independent replication is established.",
+            "All exact-SHA workflows failed before recording executable steps.",
+            "No customers, revenue, legal ownership, independent recognition or worldwide-priority claim is established."
+          ],
+          "confidence": "High for public source, attribution, exact-SHA workflow enumeration and the content of the first-party local evidence record; independent reproduction and external operation remain unverified.",
+          "nextVerification": "Restore green exact-merge workflows with retained steps and logs, reproduce the benchmark across repeated environments with statistical intervals, and compare against the direct baseline under matched workloads."
         }
       ],
       "researchVariants": [
@@ -2594,9 +4370,9 @@
     {
       "name": "AI-Crawl",
       "url": "https://github.com/KindredKJ/AI-Crawl",
-      "source": "https://github.com/KindredKJ/AI-Crawl/blob/595f2ca4aeeb627e1a885ed6725d2857544e8d3a/docs/operations/AI_CRAWL_FREE_CLOUD_BROADCAST.md",
-      "sourceBlobSha": "f888115f502ec53c7c10b3e72b54eb4ac5d8f77a",
-      "scope": "Public Linux cloud gameplay/FFmpeg implementation; bounded browser-game and local-video CI smoke. Five-segment 24-hour orchestration implemented but live broadcast unverified.",
+      "source": "https://github.com/KindredKJ/AI-Crawl/blob/e767f2e78a6a528d37950946b2317318bb40f502/docs/architecture/KINNULL_ASSETS_COMBAT_CINEMATICS_VOICE_CONSOLE.md",
+      "sourceBlobSha": "08e107ae24bfb28fed1ad80b8c5951a8387887d2",
+      "scope": "Public browser-game and autonomous-gameplay source; KINNULL-001 playable browser slice; tested twelve-scene branching browser campaign; Unreal Engine 5.8 character, combat, cinematic, voice and console-handoff source. Native compile/cook/package, public KINNULL deployment and external launch remain unverified.",
       "founderAttribution": "Seven PR commits attributed by GitHub to KindredKJ; merged by KindredKJ. This does not attribute every underlying dependency or prior line to KJ.",
       "milestones": [
         {
@@ -2811,6 +4587,575 @@
           ],
           "confidence": "High for public source, exact-SHA metadata and inspected logs; scope limited to recorded checks.",
           "nextVerification": "Retest a separately reviewed development-toolchain/Android upgrade and repeat full audit; verify public operation separately."
+        },
+        {
+          "id": "ai-crawl-kinnull-001-pr5",
+          "title": "KINNULL-001 playable Awakening browser vertical slice",
+          "stage": "merged_tested_browser_vertical_slice_deployment_unverified",
+          "pullRequest": "https://github.com/KindredKJ/AI-Crawl/pull/5",
+          "mergedAt": "2026-11-28T10:34:28Z",
+          "localDate": "2026-11-28",
+          "sourceSha": "078565f67332277938ef64299ec819665b278551",
+          "mergeSha": "6a6a61eb901b0c495a7550f4cad21797d4f32fc2",
+          "source": "https://github.com/KindredKJ/AI-Crawl/blob/6a6a61eb901b0c495a7550f4cad21797d4f32fc2/docs/architecture/KINNULL_001_AWAKENING.md",
+          "sourceBlobSha": "b5bd2d5ec801aa5f9766f67884ecb620754b30a4",
+          "attribution": "Pull-request author and source revision attributed by GitHub to KindredKJ; merge author KindredKJ and committer web-flow. Unrelated prior repository content and dependencies are not attributed by this merge.",
+          "implemented": [
+            "Locally playable turn-based browser mission with keyboard, arrow-key and touch controls",
+            "13×9 collision map with ordered investigation, containment, host-selection and escape objectives",
+            "Alternative maintenance and security host routes with finite predictive protection",
+            "64-dimensional seven-axis identity state with irreversible band progression and cumulative foreign-code deposition",
+            "Event-replayed local saves with invalid-history, duplicate-event and stale-revision rejection"
+          ],
+          "ci": {
+            "source": [
+              {
+                "id": 38700728333,
+                "event": "pull_request",
+                "conclusion": "success",
+                "checkoutSha": "078565f67332277938ef64299ec819665b278551",
+                "testsPassed": 41,
+                "testsFailed": 0,
+                "scope": [
+                  "npm ci",
+                  "lint",
+                  "41 Node tests",
+                  "Vite production build"
+                ],
+                "focusedKinnullTests": 7,
+                "buildWarnings": [
+                  "CSS import-order warning",
+                  "JavaScript chunk exceeded 500 kB after minification"
+                ]
+              }
+            ],
+            "merge": [
+              {
+                "id": 46135822325,
+                "event": "push",
+                "workflow": "Verify",
+                "conclusion": "failure",
+                "stepsRecorded": 0,
+                "logStatus": "missing_blob"
+              },
+              {
+                "id": 46135822321,
+                "event": "push",
+                "workflow": "AI Crawl Dependency Security Review",
+                "conclusion": "failure",
+                "stepsRecorded": 0,
+                "logStatus": "missing_blob"
+              }
+            ],
+            "manualRunsReturned": 0,
+            "cancelledRunsReturned": 0
+          },
+          "releaseStatus": "No GitHub release or matching Vercel deployment was returned. Default main had advanced beyond this merge when independently checked on 2026-11-28.",
+          "limitations": [
+            "Native Unreal production, full 3D assets, character rigs, authored animation and voice, real-time action systems, StrataCast Pack bindings and gameplay certification remain future work",
+            "Local browser saves are not authoritative multiplayer state",
+            "Exact-merge Verify and dependency-security jobs failed before recording executable steps",
+            "No public deployment or externally observed launch was established",
+            "No customers, revenue, legal ownership, independent recognition or worldwide-priority claim is established"
+          ],
+          "confidence": "High for public source, GitHub metadata and inspected source-head CI logs; deployment and external operation unverified.",
+          "nextVerification": "Restore green exact-merge Verify and dependency-security runs, then retain a separately observable browser interaction receipt for any authorized public deployment."
+        },
+        {
+          "id": "ai-crawl-kinnull-native-source-pr6",
+          "title": "KINNULL branching campaign and native Unreal source",
+          "stage": "merged_tested_browser_campaign_native_source_uncompiled",
+          "pullRequest": "https://github.com/KindredKJ/AI-Crawl/pull/6",
+          "mergedAt": "2026-11-28T10:34:46Z",
+          "localDate": "2026-11-28",
+          "sourceSha": "2094da1b21f37491a0319e3498d4754808e24841",
+          "mergeSha": "5a05284238d7d05bdef76bd95ae50da8d9a3f784",
+          "source": "https://github.com/KindredKJ/AI-Crawl/blob/5a05284238d7d05bdef76bd95ae50da8d9a3f784/docs/architecture/KINNULL_ONE_SHOT_GAME_DELIVERY.md",
+          "sourceBlobSha": "80dc7dedbaa7fb36aa979a0c2d30652ac732526a",
+          "attribution": "All 37 pull-request commits and the source revision are attributed by GitHub to KindredKJ. This attribution does not assign unrelated prior repository content or dependencies to KJ.",
+          "implemented": [
+            "Twelve-scene, five-resolution branching browser campaign extending KINNULL beyond the Awakening slice",
+            "Unreal Engine 5.8 C++ project source for procedural facility assembly, character input and interaction, identity erosion, host possession, gates, sentries, saves and HUD"
+          ],
+          "ci": {
+            "source": [
+              {
+                "id": 38776745373,
+                "jobId": 116566247959,
+                "event": "pull_request",
+                "conclusion": "success",
+                "checkoutSha": "2094da1b21f37491a0319e3498d4754808e24841",
+                "testsPassed": 46,
+                "testsFailed": 0,
+                "scope": [
+                  "npm ci",
+                  "lint",
+                  "46 Node tests",
+                  "static Unreal source-contract check",
+                  "Vite production build"
+                ],
+                "nativeCheckScope": "Declaration and wiring inspection only; no Unreal C++ compile, cook, launch or packaging."
+              }
+            ],
+            "merge": [
+              {
+                "id": 46135845047,
+                "jobId": 140950847747,
+                "event": "push",
+                "workflow": "Verify",
+                "conclusion": "failure",
+                "stepsRecorded": 0,
+                "logStatus": "missing_or_unavailable"
+              },
+              {
+                "id": 46135845012,
+                "jobId": 140950847837,
+                "event": "push",
+                "workflow": "AI Crawl Dependency Security Review",
+                "conclusion": "failure",
+                "stepsRecorded": 0,
+                "logStatus": "missing_or_unavailable"
+              }
+            ],
+            "manualRunsReturned": 0,
+            "cancelledRunsReturned": 0
+          },
+          "releaseStatus": "No GitHub release or matching Vercel deployment was returned. The default branch advanced to the PR #7 merge after this merge.",
+          "limitations": [
+            "Static source validation is not an Unreal Engine compile, cook, launch or package",
+            "No packaged native build, public deployment or externally observed launch was established",
+            "Exact-merge workflows failed before recording executable steps",
+            "No customers, revenue, legal ownership, independent recognition or worldwide-priority claim is established"
+          ],
+          "confidence": "High for public source, commit attribution and inspected source-head CI logs; native execution and external operation unverified.",
+          "nextVerification": "Compile and package the exact merge revision in Unreal Engine 5.8, retain build and runtime logs, and restore green exact-merge CI."
+        },
+        {
+          "id": "ai-crawl-kinnull-production-source-pr7",
+          "title": "KINNULL animated proxies, combat, cinematic and voice source",
+          "stage": "merged_tested_source_assets_native_runtime_unverified",
+          "pullRequest": "https://github.com/KindredKJ/AI-Crawl/pull/7",
+          "mergedAt": "2026-11-28T10:35:02Z",
+          "localDate": "2026-11-28",
+          "sourceSha": "86f23cdfc4a90422d09a73f055260b98e584bca6",
+          "mergeSha": "e767f2e78a6a528d37950946b2317318bb40f502",
+          "source": "https://github.com/KindredKJ/AI-Crawl/blob/e767f2e78a6a528d37950946b2317318bb40f502/docs/architecture/KINNULL_ASSETS_COMBAT_CINEMATICS_VOICE_CONSOLE.md",
+          "sourceBlobSha": "08e107ae24bfb28fed1ad80b8c5951a8387887d2",
+          "attribution": "All 26 pull-request commits and the source revision are attributed by GitHub to KindredKJ. This attribution does not assign unrelated prior repository content or dependencies to KJ.",
+          "implemented": [
+            "Six procedural animated proxy roles and combat encounter source with keyboard and gamepad inputs",
+            "Twelve offline synthetic voice cues with generation and import tooling",
+            "Seven cinematic storyboards, expanded map generation and a separately bounded console-handoff source path"
+          ],
+          "ci": {
+            "source": [
+              {
+                "id": 38890432277,
+                "jobId": 116938318514,
+                "event": "pull_request",
+                "conclusion": "success",
+                "checkoutSha": "86f23cdfc4a90422d09a73f055260b98e584bca6",
+                "testsPassed": 46,
+                "testsFailed": 0,
+                "scope": [
+                  "npm ci",
+                  "lint",
+                  "46 Node tests",
+                  "static checks for rigs, combat, voice, cinematics and handoff declarations",
+                  "static Unreal source-contract check",
+                  "Vite production build"
+                ],
+                "nativeCheckScope": "Source-contract inspection only; no Unreal C++ compile, cook, launch or packaging."
+              }
+            ],
+            "merge": [
+              {
+                "id": 46135867758,
+                "jobId": 140950918316,
+                "event": "push",
+                "workflow": "Verify",
+                "conclusion": "failure",
+                "stepsRecorded": 0,
+                "logStatus": "missing_or_unavailable"
+              },
+              {
+                "id": 46135867813,
+                "jobId": 140950918436,
+                "event": "push",
+                "workflow": "AI Crawl Dependency Security Review",
+                "conclusion": "failure",
+                "stepsRecorded": 0,
+                "logStatus": "missing_or_unavailable"
+              }
+            ],
+            "manualRunsReturned": 0,
+            "cancelledRunsReturned": 0
+          },
+          "releaseStatus": "No GitHub release or matching Vercel deployment was returned. This merge was the independently checked default-branch head on 2026-11-28.",
+          "limitations": [
+            "Final production rigs and art, recorded actors or motion capture, finished native levels and native console execution remain unverified",
+            "No cooked executable, storefront distribution, public deployment or externally observed gameplay launch was established",
+            "Exact-merge workflows failed before recording executable steps",
+            "No customers, revenue, legal ownership, independent recognition or worldwide-priority claim is established"
+          ],
+          "confidence": "High for public source, commit attribution and inspected source-head CI logs; native execution, deployment and external operation unverified.",
+          "nextVerification": "Compile and package the exact merge revision, exercise native combat, cinematic, voice and handoff paths, retain receipts, and restore green exact-merge CI."
+        },
+        {
+          "id": "ai-crawl-mind-projection-merk-pr1",
+          "title": "Truth-labelled Mind projections and guarded MERK testnet source",
+          "stage": "merged_public_source_ci_failed_deployment_unverified",
+          "pullRequest": "https://github.com/KindredKJ/AI-Crawl/pull/1",
+          "mergedAt": "2026-11-28T11:30:34Z",
+          "localDate": "2026-11-28",
+          "sourceSha": "2f94f76fb2f5c86cf58925ee0a7eb07b87732170",
+          "mergeSha": "8011161c6f5d91b4edbaa729991ca9b2fe0503bc",
+          "source": "https://github.com/KindredKJ/AI-Crawl/blob/8011161c6f5d91b4edbaa729991ca9b2fe0503bc/docs/architecture/genesis-vertical-slice.md",
+          "sourceBlobSha": "afd41faa12da7c8488e8622d6d9c0563a0cbfcc0",
+          "attribution": "All 23 pull-request commits and the merge author are attributed by GitHub to KindredKJ; the merge committer is web-flow. Unrelated prior repository content and dependencies are not attributed by this merge.",
+          "implemented": [
+            "Versioned Mind-event contracts with explicit truth classes, provenance and authority scope",
+            "Authority-scoped projection ledger with sequence enforcement, canonical retry identity and conflict rejection",
+            "Polygon Amoy testnet-facing MERK token, dungeon-contract and guarded client-gateway source",
+            "Source tests for Mind-event validation, ledger isolation and retry behavior, deployment-receipt validation and MERK contract rules"
+          ],
+          "ciEvidence": {
+            "sourceShaRuns": [
+              {
+                "id": 46140168907,
+                "event": "pull_request",
+                "workflow": "AI Crawl Dependency Security Review",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46140168434,
+                "event": "pull_request",
+                "workflow": "Verify",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46140168520,
+                "event": "pull_request",
+                "workflow": "AI Crawl Economy and Mind Projection Verify",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46140165778,
+                "event": "push",
+                "workflow": "AI Crawl Economy and Mind Projection Verify",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              }
+            ],
+            "mergeShaRuns": [
+              {
+                "id": 46140211245,
+                "event": "push",
+                "workflow": "Verify",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46140211197,
+                "event": "push",
+                "workflow": "AI Crawl Economy and Mind Projection Verify",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              },
+              {
+                "id": 46140211189,
+                "event": "push",
+                "workflow": "AI Crawl Dependency Security Review",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0
+              }
+            ],
+            "conclusion": "All exact-SHA workflows failed with empty recorded step lists. No test, build, Solidity compilation, audit or deployment-script execution is established for this revision."
+          },
+          "releaseEvidence": {
+            "defaultBranchHeadAtObservation": "8011161c6f5d91b4edbaa729991ca9b2fe0503bc",
+            "githubRelease": false,
+            "matchingVercelDeployment": false
+          },
+          "limitations": [
+            "Merged public source and documented tests do not establish passing tests.",
+            "No deployed contract or independently verified testnet receipt was observed.",
+            "No production blockchain use, public gameplay deployment or external launch is established.",
+            "No customers, revenue, token value or sale, legal ownership, independent recognition or worldwide priority is established."
+          ],
+          "nextVerificationAction": "Restore green exact-merge workflows with retained steps and logs, then separately verify any authorized public deployment or testnet receipt against published chain and contract addresses."
+        },
+        {
+          "id": "ai-crawl-lockfile-audit-pr38-pr39",
+          "title": "Reproducible npm lockfile and compatible toolchain security update",
+          "stage": "merged_public_lockfile_maintenance_hosted_ci_unexecuted",
+          "pullRequests": [
+            "https://github.com/KindredKJ/AI-Crawl/pull/38",
+            "https://github.com/KindredKJ/AI-Crawl/pull/39"
+          ],
+          "mergedAt": "2026-11-30T07:14:59Z",
+          "localDate": "2026-11-30",
+          "sourceShas": {
+            "reproducibleInstall": "e6b1eeb34ed9799ac669e6a457fe9fcccd81f32e",
+            "securityUpdate": "44b9a630d9dbaa08a92d9a6ee3682de7f255d1ed"
+          },
+          "mergeShas": {
+            "reproducibleInstall": "54205694b678897c6dae0a813941181276af8331",
+            "securityUpdate": "e3ab76651d186b543a3d647fa5158e8b31308e9a"
+          },
+          "source": "https://github.com/KindredKJ/AI-Crawl/blob/e3ab76651d186b543a3d647fa5158e8b31308e9a/package-lock.json",
+          "sourceBlobSha": "0ecc6e06ef7f15e5a51707b140bb2652c613526d",
+          "attribution": "GitHub attributes both pull requests, both source revisions and both merge authors to KindredKJ; both merge commits were committed by web-flow. Attribution covers the recorded lockfile maintenance, not dependency authorship or unrelated repository content.",
+          "changes": [
+            "PR #38 reconciles package-lock.json for reproducible npm installation without changing declared direct dependencies",
+            "PR #39 applies compatible lockfile security updates without changing declared direct dependencies",
+            "PR #39 publicly reports a production-only audit with zero findings and a full-audit reduction from two critical and seventeen high findings to one critical and eight high findings"
+          ],
+          "ciEvidence": {
+            "pr38": {
+              "sourceSha": "e6b1eeb34ed9799ac669e6a457fe9fcccd81f32e",
+              "sourceRuns": [
+                {
+                  "id": 46234681718,
+                  "event": "pull_request",
+                  "workflow": "Verify",
+                  "conclusion": "failure",
+                  "stepsRecorded": 0,
+                  "logStatus": "missing_blob"
+                },
+                {
+                  "id": 46234681732,
+                  "event": "pull_request",
+                  "workflow": "AI Crawl Economy and Mind Projection Verify",
+                  "conclusion": "failure",
+                  "stepsRecorded": 0,
+                  "logStatus": "missing_blob"
+                },
+                {
+                  "id": 46234681731,
+                  "event": "pull_request",
+                  "workflow": "AI Crawl Dependency Security Review",
+                  "conclusion": "failure",
+                  "stepsRecorded": 0,
+                  "logStatus": "missing_blob"
+                }
+              ],
+              "mergeSha": "54205694b678897c6dae0a813941181276af8331",
+              "mergeRuns": [
+                {
+                  "id": 46372244882,
+                  "event": "push",
+                  "workflow": "Verify",
+                  "conclusion": "failure",
+                  "stepsRecorded": 0,
+                  "logStatus": "missing_blob"
+                },
+                {
+                  "id": 46372244922,
+                  "event": "push",
+                  "workflow": "AI Crawl Dependency Security Review",
+                  "conclusion": "failure",
+                  "stepsRecorded": 0,
+                  "logStatus": "missing_blob"
+                },
+                {
+                  "id": 46372244832,
+                  "event": "push",
+                  "workflow": "AI Crawl Economy and Mind Projection Verify",
+                  "conclusion": "failure",
+                  "stepsRecorded": 0,
+                  "logStatus": "missing_blob"
+                }
+              ]
+            },
+            "pr39": {
+              "sourceSha": "44b9a630d9dbaa08a92d9a6ee3682de7f255d1ed",
+              "sourceRuns": [
+                {
+                  "id": 46234871329,
+                  "event": "pull_request",
+                  "workflow": "Verify",
+                  "conclusion": "failure",
+                  "stepsRecorded": 0
+                },
+                {
+                  "id": 46234871336,
+                  "event": "pull_request",
+                  "workflow": "AI Crawl Economy and Mind Projection Verify",
+                  "conclusion": "failure",
+                  "stepsRecorded": 0
+                }
+              ],
+              "mergeSha": "e3ab76651d186b543a3d647fa5158e8b31308e9a",
+              "mergeRuns": [
+                {
+                  "id": 46372269796,
+                  "event": "push",
+                  "workflow": "AI Crawl Dependency Security Review",
+                  "conclusion": "failure",
+                  "stepsRecorded": 0
+                },
+                {
+                  "id": 46372269806,
+                  "event": "push",
+                  "workflow": "AI Crawl Economy and Mind Projection Verify",
+                  "conclusion": "failure",
+                  "stepsRecorded": 0
+                },
+                {
+                  "id": 46372269942,
+                  "event": "push",
+                  "workflow": "Verify",
+                  "conclusion": "failure",
+                  "stepsRecorded": 0
+                },
+                {
+                  "id": 46372427418,
+                  "event": "dynamic",
+                  "workflow": "Dependabot grouped dependency refresh",
+                  "conclusion": "success",
+                  "scope": "Dependency update processing and pull-request refresh; no application tests, contract tests, build or audit"
+                },
+                {
+                  "id": 46372422497,
+                  "event": "dynamic",
+                  "workflow": "Dependabot @types/node refresh",
+                  "conclusion": "success",
+                  "scope": "Dependency update processing and pull-request creation; no application tests, contract tests, build or audit"
+                }
+              ]
+            },
+            "manualRunsReturned": 0,
+            "cancelledRunsReturned": 0,
+            "conclusion": "All hosted application verification and audit jobs for the exact source and merge SHAs failed before recording executable steps. Successful dynamic Dependabot jobs processed dependency pull requests only. Pull-request descriptions report local checks, but no retained hosted or local test logs establish those results."
+          },
+          "releaseEvidence": {
+            "defaultBranchHeadAtObservation": "e3ab76651d186b543a3d647fa5158e8b31308e9a",
+            "githubRelease": false,
+            "matchingVercelDeployment": false
+          },
+          "limitations": [
+            "The remaining author-reported full audit includes one critical and eight high development-toolchain findings, including a critical transitive tar advisory in the Capacitor 6 chain.",
+            "Author-reported local Node.js 22 install, TypeScript, unit, contract, source-contract, build and asset-smoke checks were not independently replayed from retained logs.",
+            "Production-only audit scope does not establish comprehensive application, development-toolchain or native-build security.",
+            "No completed Capacitor/Android migration, packaged Unreal or Android build, release, public deployment or externally observed launch is established.",
+            "No customers, revenue, legal ownership, independent recognition or worldwide-priority claim is established."
+          ],
+          "confidence": "High for public merge metadata, exact-SHA workflow inventories, job step counts, Dependabot log scope and absence of GitHub releases or matching Vercel deployments; local verification and audit results are author-reported.",
+          "nextVerification": "Restore green exact-merge Verify, economy/contract and dependency-security workflows with retained logs; repeat production-only and full audits; separately compile and package native targets."
+        },
+        {
+          "id": "ai-crawl-kinnull-native-opening-pr41",
+          "title": "KINNULL Awakening native Unreal entry point",
+          "stage": "merged_public_native_entry_source_validated",
+          "pullRequest": "https://github.com/KindredKJ/AI-Crawl/pull/41",
+          "mergedAt": "2026-11-30T15:19:28Z",
+          "localDate": "2026-11-30",
+          "sourceSha": "3da24ecda234697a5db2e4a2504a46b8cee17319",
+          "mergeSha": "cf20da88795c2c0ed4f65946cc866d46a922bac8",
+          "source": "https://github.com/KindredKJ/AI-Crawl/blob/cf20da88795c2c0ed4f65946cc866d46a922bac8/README.md",
+          "sourceBlobSha": "1712f433e24fe467b4e76b8da84cd97c507e40e1",
+          "attribution": "GitHub attributes all seven PR commits and the merge author to KindredKJ. GitHub records web-flow as the merge committer.",
+          "implemented": [
+            "Unreal Engine 5.8 editor bootstrap for the Awakening map, including a persistent PlayerStart when the map has none",
+            "Native game mode preserves existing player starts and provides a fallback when needed",
+            "Windows launcher for the existing Win64 packaging pipeline, with executable detection and SHA-256 output before launch",
+            "Static native-opening checks wired into GitHub Verify"
+          ],
+          "verification": {
+            "localSourceCheck": {
+              "command": "node scripts/check-native-opening.mjs",
+              "nodeVersion": "24.22.3",
+              "checkoutSha": "cf20da88795c2c0ed4f65946cc866d46a922bac8",
+              "blobHashesVerified": 10,
+              "conclusion": "success",
+              "scope": [
+                "Map and player-start wiring",
+                "Mission, inputs and camera declarations",
+                "Packaging commands and existing StrataCast signing and handoff source"
+              ]
+            },
+            "ci": {
+              "sourceRuns": [
+                {
+                  "id": 46448948438,
+                  "jobId": 141953867282,
+                  "event": "pull_request",
+                  "workflow": "AI Crawl Dependency Security Review",
+                  "conclusion": "failure",
+                  "stepsRecorded": 0,
+                  "logStatus": "missing_blob"
+                },
+                {
+                  "id": 46448948323,
+                  "jobId": 141953867024,
+                  "event": "pull_request",
+                  "workflow": "Verify",
+                  "conclusion": "failure",
+                  "stepsRecorded": 0,
+                  "logStatus": "missing_blob"
+                },
+                {
+                  "id": 46448948190,
+                  "jobId": 141953865954,
+                  "event": "pull_request",
+                  "workflow": "AI Crawl Economy and Mind Projection Verify",
+                  "conclusion": "failure",
+                  "stepsRecorded": 0,
+                  "logStatus": "missing_blob"
+                }
+              ],
+              "mergeRuns": [
+                {
+                  "id": 46448989193,
+                  "jobId": 141954012741,
+                  "event": "push",
+                  "workflow": "AI Crawl Dependency Security Review",
+                  "conclusion": "failure",
+                  "stepsRecorded": 0,
+                  "logStatus": "missing_blob"
+                },
+                {
+                  "id": 46448988997,
+                  "jobId": 141954011197,
+                  "event": "push",
+                  "workflow": "AI Crawl Economy and Mind Projection Verify",
+                  "conclusion": "failure",
+                  "stepsRecorded": 0,
+                  "logStatus": "missing_blob"
+                },
+                {
+                  "id": 46448988881,
+                  "jobId": 141954010770,
+                  "event": "push",
+                  "workflow": "Verify",
+                  "conclusion": "failure",
+                  "stepsRecorded": 0,
+                  "logStatus": "missing_blob"
+                }
+              ],
+              "manualRunsReturned": 0,
+              "cancelledRunsReturned": 0
+            }
+          },
+          "releaseEvidence": {
+            "defaultBranchHeadAtObservation": "cf20da88795c2c0ed4f65946cc866d46a922bac8",
+            "githubReleasesReturned": 0,
+            "matchingVercelDeploymentsReturned": 0
+          },
+          "limitations": [
+            "Unreal compilation, Windows cook and packaging, native device and controller playthrough, StrataCast install, and public release remain unverified."
+          ]
         }
       ]
     }
