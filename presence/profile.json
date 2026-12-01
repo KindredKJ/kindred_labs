@@ -3593,6 +3593,279 @@
             "Production Port Zero signatures, authenticated remote ingress, receiver-side durable deduplication, backup restoration and physical two-host operation remain unverified.",
             "Vercel readiness pertains to the site revision. Live orchestrator operation and StrataCast consumption remain unverified."
           ]
+        },
+        {
+          "id": "sdpn-g3tconnected-provisioning-pr58",
+          "title": "G3TCONNECTED local subscriber provisioning candidate",
+          "stage": "merged_local_mock_provisioning_tested",
+          "pullRequest": "https://github.com/KindredKJ/strata-data-port-network/pull/58",
+          "mergedAt": "2026-12-01T08:27:49Z",
+          "localDate": "2026-12-01",
+          "sourceSha": "0e767da948415ab7ec45591086bd5c6ffbd6f2e8",
+          "mergeSha": "9dd7d480ced9acebb891ddb4c519aea45e76fb79",
+          "source": "https://github.com/KindredKJ/strata-data-port-network/blob/9dd7d480ced9acebb891ddb4c519aea45e76fb79/docs/G3TCONNECTED-MVNO-CANDIDATE.md",
+          "sourceBlobSha": "b6105b90e361b55c34f2d03cfaa263cfe4228b5f",
+          "implementationSource": "https://github.com/KindredKJ/strata-data-port-network/blob/9dd7d480ced9acebb891ddb4c519aea45e76fb79/src/telecom/durable-provisioning.mjs",
+          "attribution": "GitHub attributes all 11 PR commits and the merge author to KindredKJ. GitHub records web-flow as the merge committer.",
+          "implemented": [
+            "Version-checked provider-neutral subscriber lifecycle and mock carrier",
+            "Local file snapshots with deterministic restart replay, persistent request IDs and audit timestamps",
+            "Webhook signature validation and replay rejection in local persistence"
+          ],
+          "verification": {
+            "local": {
+              "checkoutSha": "9dd7d480ced9acebb891ddb4c519aea45e76fb79",
+              "nodeVersion": "24.22.3",
+              "gitBlobsVerified": 6,
+              "focusedTestsPassed": 8,
+              "focusedTestsFailed": 0,
+              "scope": "Local snapshots, lifecycle and mock carrier, webhook replay protection, and timestamp validation"
+            },
+            "authorReportedAndroidIntegration": {
+              "source": "https://github.com/KindredKJ/strata-data-port-network/commit/9dd7d480ced9acebb891ddb4c519aea45e76fb79",
+              "treeSha": "aed093cce5c7302a5396250d2e0a6afba010840d",
+              "testsPassed": 180,
+              "independentlyReplayed": false
+            },
+            "ci": {
+              "sourceRuns": [
+                {
+                  "id": 46606920247,
+                  "event": "pull_request",
+                  "workflow": "SW07 Android native network entry",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142501928818,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46606920291,
+                  "event": "pull_request",
+                  "workflow": "INTERCONNECT native proof",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142501929383,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46606920694,
+                  "event": "pull_request",
+                  "workflow": "SW06-F two actual VMs",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142501930303,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46606920223,
+                  "event": "pull_request",
+                  "workflow": "Candidate verification",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142501928996,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    },
+                    {
+                      "id": 142501929344,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    },
+                    {
+                      "id": 142501929406,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    },
+                    {
+                      "id": 142501929637,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46606920218,
+                  "event": "pull_request",
+                  "workflow": "SDPN orchestrator continuous compatibility CI",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142501930135,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46606920246,
+                  "event": "pull_request",
+                  "workflow": "G3TCONNECTED provisioning candidate",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142501929148,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46606920372,
+                  "event": "pull_request",
+                  "workflow": "SDPN Community independent open-source verification",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142501929749,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46606912104,
+                  "event": "push",
+                  "workflow": "G3TCONNECTED provisioning candidate",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142501902441,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                }
+              ],
+              "mergeRuns": [
+                {
+                  "id": 46607167274,
+                  "event": "push",
+                  "workflow": "SDPN orchestrator continuous compatibility CI",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142502769867,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46607167485,
+                  "event": "push",
+                  "workflow": "INTERCONNECT native proof",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142502770497,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46607167381,
+                  "event": "push",
+                  "workflow": "SW07 Android native network entry",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142502770350,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46607167303,
+                  "event": "push",
+                  "workflow": "SW06-F two actual VMs",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142502770039,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46607167534,
+                  "event": "push",
+                  "workflow": "SDPN Community independent open-source verification",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142502770500,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                },
+                {
+                  "id": 46607167308,
+                  "event": "push",
+                  "workflow": "Candidate verification",
+                  "conclusion": "failure",
+                  "jobs": [
+                    {
+                      "id": 142502770014,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    },
+                    {
+                      "id": 142502770511,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    },
+                    {
+                      "id": 142502770537,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    },
+                    {
+                      "id": 142502770662,
+                      "stepsRecorded": 0,
+                      "logStatus": "missing_blob"
+                    }
+                  ]
+                }
+              ],
+              "manualRunsReturned": 0,
+              "cancelledRunsReturned": 0
+            }
+          },
+          "releaseEvidence": {
+            "defaultBranchHeadAtObservation": "9dd7d480ced9acebb891ddb4c519aea45e76fb79",
+            "githubReleasesReturned": 0,
+            "sourceDeployment": {
+              "id": "dpl_DeXStNS4CNAu2q7UqQwcRpysiXxk",
+              "state": "READY",
+              "environment": "preview"
+            },
+            "mergeDeployment": {
+              "id": "dpl_B29e6bu4PzfDAPxNNZRk8YV54EBD",
+              "state": "READY",
+              "environment": "production"
+            }
+          },
+          "limitations": [
+            "The persistence and carrier checks used local files and a mock adapter.",
+            "Live carrier access, real eSIM issuance, device activation and production operation of the provisioning module remain unverified."
+          ]
         }
       ]
     },
