@@ -6169,6 +6169,90 @@
             "commitStatusesReturned": 0,
             "deploymentVerified": false
           }
+        },
+        {
+          "id": "ntsa-x-krystal-single-cycle-pr23",
+          "title": "NTSA-X KRYSTAL single-cycle research implementation",
+          "stage": "merged_main_experimental_source",
+          "localDate": "2026-12-02",
+          "pullRequest": "https://github.com/KindredKJ/NTSA-X/pull/23",
+          "sourceSha": "aa4647b28e65a17db9eb786167ef47505f277eb7",
+          "mergeSha": "38bee13555e01901f3c384eaf5142a8026118367",
+          "mergedAt": "2026-12-02T14:54:52Z",
+          "source": "https://github.com/KindredKJ/NTSA-X/blob/38bee13555e01901f3c384eaf5142a8026118367/docs/KRYSTAL-SINGLE-CYCLE.md",
+          "sourceBlobSha": "3ca346de369aa1391d2f63f7bc46380f1612ee71",
+          "relatedDesignRFC": "https://github.com/KindredKJ/NTSA-X/pull/24",
+          "attribution": "GitHub attributes all ten recorded PR commits and the merge commit to KindredKJ as author. GitHub records web-flow as merge committer.",
+          "scope": "Optional COG-FU single-cycle controller with bounded read-only recall, one recurrent decoding trajectory shared by cognitive and diffusion proposals, and traces of head disagreement and execution provenance.",
+          "verification": {
+            "local": {
+              "sha": "38bee13555e01901f3c384eaf5142a8026118367",
+              "gitBlobsVerified": 8,
+              "pythonFilesCompiled": 5,
+              "nativeTestsPassed": 0,
+              "nativeTestsSkipped": 3,
+              "skipReason": "PyTorch unavailable"
+            },
+            "ci": [
+              {
+                "sha": "aa4647b28e65a17db9eb786167ef47505f277eb7",
+                "id": 46908194012,
+                "url": "https://github.com/KindredKJ/NTSA-X/actions/runs/46908194012",
+                "event": "pull_request",
+                "workflow": "NTSA-X verified throughput",
+                "conclusion": "failure",
+                "jobs": 9,
+                "stepsRecorded": 0,
+                "logs": "unavailable"
+              },
+              {
+                "sha": "aa4647b28e65a17db9eb786167ef47505f277eb7",
+                "id": 46908186192,
+                "url": "https://github.com/KindredKJ/NTSA-X/actions/runs/46908186192",
+                "event": "push",
+                "workflow": "NTSA-X verified throughput",
+                "conclusion": "failure",
+                "jobs": 9,
+                "stepsRecorded": 0,
+                "logs": "unavailable"
+              },
+              {
+                "sha": "38bee13555e01901f3c384eaf5142a8026118367",
+                "id": 46908203112,
+                "url": "https://github.com/KindredKJ/NTSA-X/actions/runs/46908203112",
+                "event": "push",
+                "workflow": "NTSA-X verified throughput",
+                "conclusion": "failure",
+                "jobs": 9,
+                "stepsRecorded": 0,
+                "logs": "unavailable"
+              },
+              {
+                "sha": "38bee13555e01901f3c384eaf5142a8026118367",
+                "id": 46908203176,
+                "url": "https://github.com/KindredKJ/NTSA-X/actions/runs/46908203176",
+                "event": "push",
+                "workflow": "Krystal checkpoint training and repeatability",
+                "conclusion": "failure",
+                "jobs": 1,
+                "stepsRecorded": 0,
+                "logs": "unavailable"
+              }
+            ],
+            "manualRunsReturned": 0,
+            "cancelledRunsReturned": 0,
+            "checkpointWorkflowArtifactsReturned": 0
+          },
+          "releaseEvidence": {
+            "defaultBranchHeadAtObservation": "38bee13555e01901f3c384eaf5142a8026118367",
+            "githubReleasesReturned": 0,
+            "commitStatusesReturned": 0,
+            "deploymentVerified": false
+          },
+          "limitations": [
+            "Head agreement is an internal diagnostic. Factual accuracy, trained-checkpoint performance and production behavior remain unverified.",
+            "The single-cycle implementation covers part of the KRYSTAL research direction described in the earlier RFC."
+          ]
         }
       ],
       "researchVariants": [
