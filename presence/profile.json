@@ -5988,6 +5988,187 @@
           "limitations": [
             "The focused run did not exercise the full repository CI matrix or evaluate production performance or general reasoning."
           ]
+        },
+        {
+          "id": "ntsa-x-scasi-plugcore-auxiliary-pr36-39-40",
+          "title": "NTSA-X SCASI III, PlugCore and Auxiliary recall research",
+          "stage": "research_source_with_focused_local_verification",
+          "localDate": "2026-12-02",
+          "attribution": "GitHub attributes 42 recorded PR commits and three merge authors to KindredKJ. GitHub records web-flow as merge committer.",
+          "pullRequests": [
+            {
+              "number": 36,
+              "pullRequest": "https://github.com/KindredKJ/NTSA-X/pull/36",
+              "sourceSha": "7d1ff32a4fc9be41e82b5afa08046949dbf61338",
+              "mergeSha": "87204eef919a1160c2507e48e8f4537fe199f7ab",
+              "mergedAt": "2026-12-02T14:53:59Z",
+              "baseBranch": "main",
+              "onObservedDefaultBranch": true,
+              "source": "https://github.com/KindredKJ/NTSA-X/blob/87204eef919a1160c2507e48e8f4537fe199f7ab/docs/SCASI-III-3-NEURAL-ASSIMILATION.md",
+              "sourceBlobSha": "b366ef0c915c3ab60c6ccf47f6ada606ce382de5",
+              "prCommitsAttributedToKindredKJ": 15,
+              "scope": "SCASI III through III.3 adds predictive prerequisite mapping, validated symbolic condensation, a paired checkpoint-continuation experiment, and opt-in trainer progress telemetry. Held-out native checkpoint gains remain unverified.",
+              "ci": [
+                {
+                  "id": 46908015548,
+                  "url": "https://github.com/KindredKJ/NTSA-X/actions/runs/46908015548",
+                  "sha": "7d1ff32a4fc9be41e82b5afa08046949dbf61338",
+                  "event": "pull_request",
+                  "conclusion": "failure",
+                  "latestAttempt": 1,
+                  "jobs": 9,
+                  "stepsRecorded": 0,
+                  "jobLogs": "unavailable"
+                },
+                {
+                  "id": 46908008882,
+                  "url": "https://github.com/KindredKJ/NTSA-X/actions/runs/46908008882",
+                  "sha": "7d1ff32a4fc9be41e82b5afa08046949dbf61338",
+                  "event": "push",
+                  "conclusion": "failure",
+                  "latestAttempt": 1,
+                  "jobs": 9,
+                  "stepsRecorded": 0,
+                  "jobLogs": "unavailable"
+                },
+                {
+                  "id": 46908027634,
+                  "url": "https://github.com/KindredKJ/NTSA-X/actions/runs/46908027634",
+                  "sha": "87204eef919a1160c2507e48e8f4537fe199f7ab",
+                  "event": "push",
+                  "conclusion": "failure",
+                  "latestAttempt": 1,
+                  "jobs": 9,
+                  "stepsRecorded": 0,
+                  "jobLogs": "unavailable"
+                }
+              ]
+            },
+            {
+              "number": 40,
+              "pullRequest": "https://github.com/KindredKJ/NTSA-X/pull/40",
+              "sourceSha": "e08ff1cdfed0002c75d3bde4a7891413838064ad",
+              "mergeSha": "d5b4b0d346b1fc6a04e45864421e7cdd3bf38be0",
+              "mergedAt": "2026-12-02T14:53:11Z",
+              "baseBranch": "main",
+              "onObservedDefaultBranch": true,
+              "source": "https://github.com/KindredKJ/NTSA-X/blob/d5b4b0d346b1fc6a04e45864421e7cdd3bf38be0/docs/PLUGCORE_NEURAL_SKILLS.md",
+              "sourceBlobSha": "8d57270770fbe30b14f192f3d5822cefe227cf8c",
+              "prCommitsAttributedToKindredKJ": 7,
+              "scope": "PlugCore v0.2.0 adds trainable recurrent skill adapters, skill-only training with base weights frozen, and separate skill snapshots. The local verification did not exercise its PyTorch model integration.",
+              "ci": [
+                {
+                  "id": 46907857993,
+                  "url": "https://github.com/KindredKJ/NTSA-X/actions/runs/46907857993",
+                  "sha": "e08ff1cdfed0002c75d3bde4a7891413838064ad",
+                  "event": "pull_request",
+                  "conclusion": "failure",
+                  "latestAttempt": 1,
+                  "jobs": 9,
+                  "stepsRecorded": 0,
+                  "jobLogs": "unavailable"
+                },
+                {
+                  "id": 46907850265,
+                  "url": "https://github.com/KindredKJ/NTSA-X/actions/runs/46907850265",
+                  "sha": "e08ff1cdfed0002c75d3bde4a7891413838064ad",
+                  "event": "push",
+                  "conclusion": "failure",
+                  "latestAttempt": 1,
+                  "jobs": 9,
+                  "stepsRecorded": 0,
+                  "jobLogs": "unavailable"
+                },
+                {
+                  "id": 46907867857,
+                  "url": "https://github.com/KindredKJ/NTSA-X/actions/runs/46907867857",
+                  "sha": "d5b4b0d346b1fc6a04e45864421e7cdd3bf38be0",
+                  "event": "push",
+                  "conclusion": "failure",
+                  "latestAttempt": 1,
+                  "jobs": 9,
+                  "stepsRecorded": 0,
+                  "jobLogs": "unavailable"
+                }
+              ]
+            },
+            {
+              "number": 39,
+              "pullRequest": "https://github.com/KindredKJ/NTSA-X/pull/39",
+              "sourceSha": "ce5e2b7822f7d7e0ceea25922305159a399669dd",
+              "mergeSha": "f0fc2dd79ca6c58753c942d23bfff2eb9c835899",
+              "mergedAt": "2026-12-02T14:51:36Z",
+              "baseBranch": "feat/auxiliary-pdc-foundation",
+              "onObservedDefaultBranch": false,
+              "source": "https://github.com/KindredKJ/NTSA-X/blob/f0fc2dd79ca6c58753c942d23bfff2eb9c835899/docs/ENDTOEND-RECALL-VERIFICATION-v0.3.md",
+              "sourceBlobSha": "b416920e9c0d41733dd7d020b3d9c1506497765a",
+              "prCommitsAttributedToKindredKJ": 20,
+              "scope": "Auxiliary Recall-Before-Inference v0.3 adds paired decode evidence and a calibration gate on a public feature branch outside main. The project’s synthetic near-match challenge produced false applications and the gate withheld activation. Trained-checkpoint effectiveness remains unverified.",
+              "ci": [
+                {
+                  "id": 44005744647,
+                  "url": "https://github.com/KindredKJ/NTSA-X/actions/runs/44005744647",
+                  "sha": "ce5e2b7822f7d7e0ceea25922305159a399669dd",
+                  "event": "pull_request",
+                  "conclusion": "failure",
+                  "latestAttempt": 3,
+                  "jobs": 9,
+                  "stepsRecorded": 0,
+                  "jobLogs": "unavailable",
+                  "earlierAttempts": [
+                    {
+                      "attempt": 1,
+                      "conclusion": "failure"
+                    },
+                    {
+                      "attempt": 2,
+                      "conclusion": "failure"
+                    }
+                  ]
+                },
+                {
+                  "id": 44005738780,
+                  "url": "https://github.com/KindredKJ/NTSA-X/actions/runs/44005738780",
+                  "sha": "ce5e2b7822f7d7e0ceea25922305159a399669dd",
+                  "event": "push",
+                  "conclusion": "failure",
+                  "latestAttempt": 1,
+                  "jobs": 9,
+                  "stepsRecorded": 0,
+                  "jobLogs": "unavailable"
+                },
+                {
+                  "id": 46907554467,
+                  "url": "https://github.com/KindredKJ/NTSA-X/actions/runs/46907554467",
+                  "sha": "f0fc2dd79ca6c58753c942d23bfff2eb9c835899",
+                  "event": "push",
+                  "conclusion": "failure",
+                  "latestAttempt": 1,
+                  "jobs": 9,
+                  "stepsRecorded": 0,
+                  "jobLogs": "unavailable"
+                }
+              ]
+            }
+          ],
+          "verification": {
+            "local": {
+              "sha": "87204eef919a1160c2507e48e8f4537fe199f7ab",
+              "gitBlobsVerified": 42,
+              "collected": 42,
+              "passed": 38,
+              "skipped": 4,
+              "scope": "SCASI symbolic research and fixture-driven runtime integration, SQLite rule persistence, and trainer telemetry. Two SCASI COG-FU tests and two PlugCore native-model tests required PyTorch and were skipped. Auxiliary feature-branch calibration was outside the rerun."
+            },
+            "manualRunsReturned": 0,
+            "cancelledRunsReturned": 0
+          },
+          "releaseEvidence": {
+            "defaultBranchHeadAtObservation": "87204eef919a1160c2507e48e8f4537fe199f7ab",
+            "githubReleasesReturned": 0,
+            "commitStatusesReturned": 0,
+            "deploymentVerified": false
+          }
         }
       ],
       "researchVariants": [
