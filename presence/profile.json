@@ -4874,6 +4874,179 @@
           "limitations": [
             "Actual NTSA-X checkpoint inference, packaged device execution and physical transport remain unverified."
           ]
+        },
+        {
+          "id": "sdpn-visor-hyperouranios-pr67",
+          "title": "SDPN Visor and persistent Hyperouranios prototype",
+          "stage": "merged_main_local_prototype_tested",
+          "pullRequest": "https://github.com/KindredKJ/strata-data-port-network/pull/67",
+          "sourceSha": "7f87740b9ebfd5b8ecde08ac753dd8570e9dc29c",
+          "mergeSha": "23c1e1321203ed76039155040663508377502d52",
+          "mergedAt": "2026-12-02T01:00:34Z",
+          "localDate": "2026-12-01",
+          "source": "https://github.com/KindredKJ/strata-data-port-network/blob/23c1e1321203ed76039155040663508377502d52/docs/VISOR-DEDICATED-PLANE-V1.md",
+          "sourceBlobSha": "04a9121da1c43ee10b8959f5304947374c2dbbac",
+          "sharedStateControlSource": "https://github.com/KindredKJ/strata-data-port-network/blob/23c1e1321203ed76039155040663508377502d52/docs/VISOR-SW06-EVENT-RECONSTRUCTION.md",
+          "attribution": "GitHub attributes all three recorded PR commits and the merge author to KindredKJ. GitHub records web-flow as merge committer.",
+          "implemented": [
+            "Loopback SDPN Visor daemon and persistent Hyperouranios world",
+            "Signed Port enrollment, identity-only observation, and destination-scoped collapse declarations"
+          ],
+          "verification": {
+            "local": {
+              "sha": "23c1e1321203ed76039155040663508377502d52",
+              "nodeVersion": "24.22.3",
+              "gitBlobsVerified": 4,
+              "focusedPasses": 1,
+              "scope": "100 virtual identities, 99 peers per identity, payload exclusion, event scoping, restart persistence and one separate installer process on one host"
+            },
+            "ci": [
+              {
+                "sha": "7f87740b9ebfd5b8ecde08ac753dd8570e9dc29c",
+                "runs": [
+                  {
+                    "id": 46783653979,
+                    "event": "pull_request",
+                    "workflow": "SDPN orchestrator continuous compatibility CI",
+                    "conclusion": "failure",
+                    "jobs": 1,
+                    "stepsRecorded": 0,
+                    "logs": "unavailable"
+                  },
+                  {
+                    "id": 46783653943,
+                    "event": "pull_request",
+                    "workflow": "SW06-F two actual VMs",
+                    "conclusion": "failure",
+                    "jobs": 1,
+                    "stepsRecorded": 0,
+                    "logs": "unavailable"
+                  },
+                  {
+                    "id": 46783653993,
+                    "event": "pull_request",
+                    "workflow": "Candidate verification",
+                    "conclusion": "failure",
+                    "jobs": 4,
+                    "stepsRecorded": 0,
+                    "logs": "unavailable"
+                  },
+                  {
+                    "id": 46783653903,
+                    "event": "pull_request",
+                    "workflow": "SW07 Android native network entry",
+                    "conclusion": "failure",
+                    "jobs": 1,
+                    "stepsRecorded": 0,
+                    "logs": "unavailable"
+                  },
+                  {
+                    "id": 46783653861,
+                    "event": "pull_request",
+                    "workflow": "SDPN Community independent open-source verification",
+                    "conclusion": "failure",
+                    "jobs": 1,
+                    "stepsRecorded": 0,
+                    "logs": "unavailable"
+                  },
+                  {
+                    "id": 46783653944,
+                    "event": "pull_request",
+                    "workflow": "INTERCONNECT native proof",
+                    "conclusion": "failure",
+                    "jobs": 1,
+                    "stepsRecorded": 0,
+                    "logs": "unavailable"
+                  }
+                ],
+                "manualRunsReturned": 0,
+                "cancelledRunsReturned": 0
+              },
+              {
+                "sha": "23c1e1321203ed76039155040663508377502d52",
+                "runs": [
+                  {
+                    "id": 46783693907,
+                    "event": "push",
+                    "workflow": "SDPN Community independent open-source verification",
+                    "conclusion": "failure",
+                    "jobs": 1,
+                    "stepsRecorded": 0,
+                    "logs": "unavailable"
+                  },
+                  {
+                    "id": 46783693794,
+                    "event": "push",
+                    "workflow": "INTERCONNECT native proof",
+                    "conclusion": "failure",
+                    "jobs": 1,
+                    "stepsRecorded": 0,
+                    "logs": "unavailable"
+                  },
+                  {
+                    "id": 46783693721,
+                    "event": "push",
+                    "workflow": "SW07 Android native network entry",
+                    "conclusion": "failure",
+                    "jobs": 1,
+                    "stepsRecorded": 0,
+                    "logs": "unavailable"
+                  },
+                  {
+                    "id": 46783693822,
+                    "event": "push",
+                    "workflow": "Candidate verification",
+                    "conclusion": "failure",
+                    "jobs": 4,
+                    "stepsRecorded": 0,
+                    "logs": "unavailable"
+                  },
+                  {
+                    "id": 46783693789,
+                    "event": "push",
+                    "workflow": "SDPN orchestrator continuous compatibility CI",
+                    "conclusion": "failure",
+                    "jobs": 1,
+                    "stepsRecorded": 0,
+                    "logs": "unavailable"
+                  },
+                  {
+                    "id": 46783693719,
+                    "event": "push",
+                    "workflow": "SW06-F two actual VMs",
+                    "conclusion": "failure",
+                    "jobs": 1,
+                    "stepsRecorded": 0,
+                    "logs": "unavailable"
+                  }
+                ],
+                "manualRunsReturned": 0,
+                "cancelledRunsReturned": 0
+              }
+            ]
+          },
+          "releaseEvidence": {
+            "defaultBranchHeadAtObservation": "23c1e1321203ed76039155040663508377502d52",
+            "githubReleasesReturned": 0,
+            "deployments": [
+              {
+                "sha": "7f87740b9ebfd5b8ecde08ac753dd8570e9dc29c",
+                "id": "dpl_HCKapDhfBdCpDXMikbxKUMffXWvm",
+                "state": "READY",
+                "environment": "preview"
+              },
+              {
+                "sha": "23c1e1321203ed76039155040663508377502d52",
+                "id": "dpl_FqBBH6kUL3TmyJNhxyR9iWqzx5R4",
+                "state": "READY",
+                "environment": "production"
+              }
+            ]
+          },
+          "limitations": [
+            "SW06 uses an encrypted vault, test key and separate signed binding shared by design. It was outside the local rerun.",
+            "Visibility-only reconstruction, hardened isolation, remote enrollment and continuous operation remain unverified."
+          ]
         }
       ]
     },
