@@ -410,6 +410,16 @@ Thirty focused tests passed locally from [`957543d156b5f8d8590f21bd578dd8d0a0a76
 
 For PRs #52, #46 and #64, Vercel marked the corresponding production site revisions ready. GitHub listed no release. The deployment records establish site build status, while runtime operation of the new modules remains unverified.
 
+### 2026-12-01 — SDPN Visor and persistent Hyperouranios prototype
+
+[SDPN PR #67](https://github.com/KindredKJ/strata-data-port-network/pull/67) merged to `main` as [`23c1e1321203ed76039155040663508377502d52`](https://github.com/KindredKJ/strata-data-port-network/commit/23c1e1321203ed76039155040663508377502d52) from [`7f87740b9ebfd5b8ecde08ac753dd8570e9dc29c`](https://github.com/KindredKJ/strata-data-port-network/commit/7f87740b9ebfd5b8ecde08ac753dd8570e9dc29c). GitHub attributes the three recorded PR commits and the merge author to KindredKJ, with `web-flow` as merge committer.
+
+The [public implementation](https://github.com/KindredKJ/strata-data-port-network/blob/23c1e1321203ed76039155040663508377502d52/docs/VISOR-DEDICATED-PLANE-V1.md) adds a loopback-only SDPN Visor daemon and a persistent Hyperouranios world with signed Port enrollment, identity-only peer observation, and destination-scoped collapse declarations. The local test passed on the exact merge. It checked 100 virtual identities, 99 visible peers per identity, payload exclusion, event scoping, restart persistence, and one separate installer process. This exercised one host.
+
+The [SW06 control](https://github.com/KindredKJ/strata-data-port-network/blob/23c1e1321203ed76039155040663508377502d52/docs/VISOR-SW06-EVENT-RECONSTRUCTION.md) uses a shared encrypted vault, a shared test key and a separate signed binding for reconstruction. That control was outside this rerun. Visibility-only reconstruction, hardened isolation, remote enrollment and continuous operation remain unverified.
+
+Six source PR workflows and six merge push workflows failed with zero recorded steps across 18 jobs and unavailable logs. Neither SHA returned a manual or cancelled run. The default branch was at the merge when checked. GitHub listed no release. Vercel marked the source preview and merge production site revisions ready. Runtime operation of the daemon on those deployments remains unverified.
+
 ### 2026-11-28 — NTSA-X SW12 compositional convergence and recall benchmark source
 
 [NTSA-X PR #42](https://github.com/KindredKJ/NTSA-X/pull/42) merged to `main` as [`5f144e6bd8dcca69986ae9e76aab14893aabd2fe`](https://github.com/KindredKJ/NTSA-X/commit/5f144e6bd8dcca69986ae9e76aab14893aabd2fe). All three pull-request commits and the merge author are attributed by GitHub to KindredKJ; the merge committer is `web-flow`. This attribution covers the recorded contribution and does not assign unrelated prior repository content or dependencies to KJ.
