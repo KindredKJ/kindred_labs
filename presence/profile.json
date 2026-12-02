@@ -5047,6 +5047,239 @@
             "SW06 uses an encrypted vault, test key and separate signed binding shared by design. It was outside the local rerun.",
             "Visibility-only reconstruction, hardened isolation, remote enrollment and continuous operation remain unverified."
           ]
+        },
+        {
+          "id": "sdpn-quic-wire-activation-pr50",
+          "title": "SDPN QUIC wire profile and signed activation policy",
+          "stage": "merged_main_focused_tests_passed",
+          "pullRequest": "https://github.com/KindredKJ/strata-data-port-network/pull/50",
+          "sourceSha": "cf13e209e5093ef56f04190c6b04d3e6e31f2fe8",
+          "mergeSha": "fd77980d26ef94b800943bc92e0d9e5f8fab09b6",
+          "mergedAt": "2026-12-02T01:07:39Z",
+          "localDate": "2026-12-01",
+          "source": "https://github.com/KindredKJ/strata-data-port-network/blob/fd77980d26ef94b800943bc92e0d9e5f8fab09b6/docs/SDPN-UDP-QUIC-WIRE-V1.md",
+          "sourceBlobSha": "54353228c1351dc795d79c78040258be00b76855",
+          "evidenceVerifierSource": "https://github.com/KindredKJ/strata-data-port-network/blob/fd77980d26ef94b800943bc92e0d9e5f8fab09b6/docs/SDPN-PHYSICAL-EVIDENCE-VERIFIER-V1.md",
+          "attribution": "GitHub attributes all 38 recorded PR commits and the merge author to KindredKJ, with web-flow as merge committer.",
+          "implemented": [
+            "Versioned SDPN UDP/QUIC wire profile and Linux mTLS transport pilot",
+            "Ed25519-signed measurement and witness verification, with a per-session activation policy that keeps or restores the baseline when evidence fails"
+          ],
+          "verification": {
+            "local": {
+              "sha": "fd77980d26ef94b800943bc92e0d9e5f8fab09b6",
+              "nodeVersion": "24.22.3",
+              "gitBlobsVerified": 8,
+              "focusedPasses": 19,
+              "scope": "JavaScript wire records and diagnostics, signed-evidence validation using test fixtures, and activation and baseline fallback policy"
+            },
+            "ci": [
+              {
+                "sha": "cf13e209e5093ef56f04190c6b04d3e6e31f2fe8",
+                "runs": [
+                  {
+                    "id": 46784239357,
+                    "event": "pull_request",
+                    "workflow": "SDPN Community independent open-source verification",
+                    "conclusion": "failure",
+                    "jobs": 1,
+                    "stepsRecorded": 0,
+                    "logs": "unavailable"
+                  },
+                  {
+                    "id": 46784239339,
+                    "event": "pull_request",
+                    "workflow": "SW07 Android native network entry",
+                    "conclusion": "failure",
+                    "jobs": 1,
+                    "stepsRecorded": 0,
+                    "logs": "unavailable"
+                  },
+                  {
+                    "id": 46784239285,
+                    "event": "pull_request",
+                    "workflow": "SW06-F two actual VMs",
+                    "conclusion": "failure",
+                    "jobs": 1,
+                    "stepsRecorded": 0,
+                    "logs": "unavailable"
+                  },
+                  {
+                    "id": 46784239343,
+                    "event": "pull_request",
+                    "workflow": "SDPN QUIC pilot",
+                    "conclusion": "failure",
+                    "jobs": 1,
+                    "stepsRecorded": 0,
+                    "logs": "unavailable"
+                  },
+                  {
+                    "id": 46784239250,
+                    "event": "pull_request",
+                    "workflow": "SDPN native signed evidence verifier",
+                    "conclusion": "failure",
+                    "jobs": 1,
+                    "stepsRecorded": 0,
+                    "logs": "unavailable"
+                  },
+                  {
+                    "id": 46784239183,
+                    "event": "pull_request",
+                    "workflow": "Candidate verification",
+                    "conclusion": "failure",
+                    "jobs": 4,
+                    "stepsRecorded": 0,
+                    "logs": "unavailable"
+                  },
+                  {
+                    "id": 46784239274,
+                    "event": "pull_request",
+                    "workflow": "External Proof v1",
+                    "conclusion": "failure",
+                    "jobs": 1,
+                    "stepsRecorded": 0,
+                    "logs": "unavailable"
+                  },
+                  {
+                    "id": 46784239260,
+                    "event": "pull_request",
+                    "workflow": "INTERCONNECT native proof",
+                    "conclusion": "failure",
+                    "jobs": 1,
+                    "stepsRecorded": 0,
+                    "logs": "unavailable"
+                  },
+                  {
+                    "id": 46784239364,
+                    "event": "pull_request",
+                    "workflow": "SDPN orchestrator continuous compatibility CI",
+                    "conclusion": "failure",
+                    "jobs": 1,
+                    "stepsRecorded": 0,
+                    "logs": "unavailable"
+                  }
+                ],
+                "manualRunsReturned": 0,
+                "cancelledRunsReturned": 0
+              },
+              {
+                "sha": "fd77980d26ef94b800943bc92e0d9e5f8fab09b6",
+                "runs": [
+                  {
+                    "id": 46784687452,
+                    "event": "push",
+                    "workflow": "SW06-F two actual VMs",
+                    "conclusion": "failure",
+                    "jobs": 1,
+                    "stepsRecorded": 0,
+                    "logs": "unavailable"
+                  },
+                  {
+                    "id": 46784687446,
+                    "event": "push",
+                    "workflow": "SDPN orchestrator continuous compatibility CI",
+                    "conclusion": "failure",
+                    "jobs": 1,
+                    "stepsRecorded": 0,
+                    "logs": "unavailable"
+                  },
+                  {
+                    "id": 46784687463,
+                    "event": "push",
+                    "workflow": "SDPN Community independent open-source verification",
+                    "conclusion": "failure",
+                    "jobs": 1,
+                    "stepsRecorded": 0,
+                    "logs": "unavailable"
+                  },
+                  {
+                    "id": 46784687607,
+                    "event": "push",
+                    "workflow": "INTERCONNECT native proof",
+                    "conclusion": "failure",
+                    "jobs": 1,
+                    "stepsRecorded": 0,
+                    "logs": "unavailable"
+                  },
+                  {
+                    "id": 46784687477,
+                    "event": "push",
+                    "workflow": "SDPN native signed evidence verifier",
+                    "conclusion": "failure",
+                    "jobs": 1,
+                    "stepsRecorded": 0,
+                    "logs": "unavailable"
+                  },
+                  {
+                    "id": 46784687434,
+                    "event": "push",
+                    "workflow": "SW07 Android native network entry",
+                    "conclusion": "failure",
+                    "jobs": 1,
+                    "stepsRecorded": 0,
+                    "logs": "unavailable"
+                  },
+                  {
+                    "id": 46784687502,
+                    "event": "push",
+                    "workflow": "Candidate verification",
+                    "conclusion": "failure",
+                    "jobs": 4,
+                    "stepsRecorded": 0,
+                    "logs": "unavailable"
+                  }
+                ],
+                "manualRunsReturned": 0,
+                "cancelledRunsReturned": 0
+              }
+            ],
+            "earlierCi": {
+              "sourceSha": "b5f5f415ec063566e0f828b9450d3d7b7b97817a",
+              "runs": [
+                {
+                  "id": 42118774905,
+                  "url": "https://github.com/KindredKJ/strata-data-port-network/actions/runs/42118774905",
+                  "event": "push",
+                  "conclusion": "failure",
+                  "scope": "C++ pilot compiled and native mTLS loopback CTest failed"
+                },
+                {
+                  "id": 42118782564,
+                  "url": "https://github.com/KindredKJ/strata-data-port-network/actions/runs/42118782564",
+                  "event": "pull_request",
+                  "conclusion": "failure",
+                  "scope": "PR test merge compiled the C++ pilot and failed native mTLS loopback CTest"
+                },
+                {
+                  "id": 42118782536,
+                  "url": "https://github.com/KindredKJ/strata-data-port-network/actions/runs/42118782536",
+                  "event": "pull_request",
+                  "conclusion": "success",
+                  "scope": "PR test merge compiled the native verifier and passed its single CTest"
+                }
+              ]
+            }
+          },
+          "releaseEvidence": {
+            "defaultBranchHeadAtObservation": "fd77980d26ef94b800943bc92e0d9e5f8fab09b6",
+            "githubReleasesReturned": 0,
+            "siteDeploymentStatuses": [
+              {
+                "sha": "cf13e209e5093ef56f04190c6b04d3e6e31f2fe8",
+                "environment": "preview",
+                "state": "READY"
+              },
+              {
+                "sha": "fd77980d26ef94b800943bc92e0d9e5f8fab09b6",
+                "environment": "production",
+                "state": "READY"
+              }
+            ]
+          },
+          "limitations": [
+            "The focused tests did not run the native QUIC pilot. Vercel site readiness does not verify the native transport or session activation.",
+            "Two-physical-host qualification, live traffic redirection and the 40% p95 improvement target remain unverified."
+          ]
         }
       ]
     },
