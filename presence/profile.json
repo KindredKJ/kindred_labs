@@ -5657,6 +5657,271 @@
           ],
           "confidence": "High for public source, attribution, exact-SHA workflow enumeration and the content of the first-party local evidence record; independent reproduction and external operation remain unverified.",
           "nextVerification": "Restore green exact-merge workflows with retained steps and logs, reproduce the benchmark across repeated environments with statistical intervals, and compare against the direct baseline under matched workloads."
+        },
+        {
+          "id": "ntsa-x-memory-evaluation-pr30-32-34-35",
+          "title": "NTSA-X research merges for memory and evaluation",
+          "stage": "merged_main_research_source",
+          "localDate": "2026-12-02",
+          "attribution": "GitHub attributes 25 recorded PR commits and five merge commits to KindredKJ as author, with web-flow recorded as merge committer.",
+          "merges": [
+            {
+              "number": 35,
+              "pullRequest": "https://github.com/KindredKJ/NTSA-X/pull/35",
+              "sourceSha": "241b82736338837671d59f13abaa4c670a2d9768",
+              "mergeSha": "b6144f2abd21ad4f6cede31d2dfb0268757e6d5d",
+              "mergedAt": "2026-12-02T14:40:34Z",
+              "source": "https://github.com/KindredKJ/NTSA-X/blob/b6144f2abd21ad4f6cede31d2dfb0268757e6d5d/docs/SEMANTIC_MEMORY_V02.md",
+              "prCommitsAttributedToKindredKJ": 5,
+              "scope": "Opt-in AbsOrBits semantic memory with SQLite and scope controls.",
+              "sourceRuns": [
+                {
+                  "id": 42413664140,
+                  "url": "https://github.com/KindredKJ/NTSA-X/actions/runs/42413664140",
+                  "event": "pull_request",
+                  "workflow": "NTSA-X verified throughput",
+                  "conclusion": "success",
+                  "jobs": 9
+                },
+                {
+                  "id": 42413660358,
+                  "url": "https://github.com/KindredKJ/NTSA-X/actions/runs/42413660358",
+                  "event": "push",
+                  "workflow": "NTSA-X verified throughput",
+                  "conclusion": "success",
+                  "jobs": 9
+                }
+              ],
+              "observedSourceTestScope": "12 semantic-memory tests per standard Windows and Linux job, including a recall-before-generation fixture. Synthetic embeddings do not verify language-level retrieval quality.",
+              "mergeRuns": [
+                {
+                  "id": 46905372428,
+                  "url": "https://github.com/KindredKJ/NTSA-X/actions/runs/46905372428",
+                  "event": "push",
+                  "workflow": "NTSA-X verified throughput",
+                  "conclusion": "failure",
+                  "jobs": 9,
+                  "stepsRecorded": 0,
+                  "jobLogs": "unavailable"
+                }
+              ]
+            },
+            {
+              "number": 34,
+              "pullRequest": "https://github.com/KindredKJ/NTSA-X/pull/34",
+              "sourceSha": "436af58c38357db30614604c9181309c980eca65",
+              "mergeSha": "0afe52a1035baa800b1b95fbde042c6e0c174bdd",
+              "mergedAt": "2026-12-02T14:40:42Z",
+              "source": "https://github.com/KindredKJ/NTSA-X/blob/0afe52a1035baa800b1b95fbde042c6e0c174bdd/docs/NATIVE_TRANSFORMER_CONTROLLED_STUDY.md",
+              "prCommitsAttributedToKindredKJ": 5,
+              "scope": "Two-seed CPU next-byte study on ARC-AGI-2 training JSON, with matched token exposure and unequal compute. Preferred architecture varied by seed.",
+              "sourceRuns": [
+                {
+                  "id": 41521410428,
+                  "url": "https://github.com/KindredKJ/NTSA-X/actions/runs/41521410428",
+                  "event": "pull_request",
+                  "workflow": "NTSA-X verified throughput",
+                  "conclusion": "success",
+                  "jobs": 9
+                },
+                {
+                  "id": 41521344735,
+                  "url": "https://github.com/KindredKJ/NTSA-X/actions/runs/41521344735",
+                  "event": "push",
+                  "workflow": "NTSA-X native recurrence versus causal Transformer",
+                  "conclusion": "success",
+                  "jobs": 3
+                },
+                {
+                  "id": 41521344606,
+                  "url": "https://github.com/KindredKJ/NTSA-X/actions/runs/41521344606",
+                  "event": "push",
+                  "workflow": "NTSA-X verified throughput",
+                  "conclusion": "success",
+                  "jobs": 9
+                }
+              ],
+              "observedSourceTestScope": "Three focused tests per OS and a cross-platform research review in the dedicated push workflow. The study does not measure puzzle-solving.",
+              "mergeRuns": [
+                {
+                  "id": 46905397021,
+                  "url": "https://github.com/KindredKJ/NTSA-X/actions/runs/46905397021",
+                  "event": "push",
+                  "workflow": "NTSA-X verified throughput",
+                  "conclusion": "failure",
+                  "jobs": 9,
+                  "stepsRecorded": 0,
+                  "jobLogs": "unavailable"
+                }
+              ]
+            },
+            {
+              "number": 32,
+              "pullRequest": "https://github.com/KindredKJ/NTSA-X/pull/32",
+              "sourceSha": "dc6562aeae49557fc1e4082a9b399b8490f450e5",
+              "mergeSha": "b774d0e783ff74af18daf8b71d20ab653d57ed25",
+              "mergedAt": "2026-12-02T14:41:18Z",
+              "source": "https://github.com/KindredKJ/NTSA-X/blob/b774d0e783ff74af18daf8b71d20ab653d57ed25/ntsa_x/arc3_live_agent.py",
+              "prCommitsAttributedToKindredKJ": 3,
+              "scope": "Bounded SDK developer attempt on one ARC-AGI-3 game.",
+              "sourceRuns": [
+                {
+                  "id": 41518051742,
+                  "url": "https://github.com/KindredKJ/NTSA-X/actions/runs/41518051742",
+                  "event": "pull_request",
+                  "workflow": "NTSA-X verified throughput",
+                  "conclusion": "success",
+                  "jobs": 9
+                },
+                {
+                  "id": 41517451000,
+                  "url": "https://github.com/KindredKJ/NTSA-X/actions/runs/41517451000",
+                  "event": "push",
+                  "workflow": "NTSA-X verified throughput",
+                  "conclusion": "success",
+                  "jobs": 9
+                },
+                {
+                  "id": 41517451266,
+                  "url": "https://github.com/KindredKJ/NTSA-X/actions/runs/41517451266",
+                  "event": "push",
+                  "workflow": "ARC-AGI-3 live official SDK developer attempt",
+                  "conclusion": "success",
+                  "jobs": 1
+                }
+              ],
+              "observedSourceTestScope": "Three deterministic policy tests on Windows and Linux. Dedicated push logs show an organizer SDK scorecard returned, without a verified competition submission or leaderboard result.",
+              "mergeRuns": [
+                {
+                  "id": 46905514588,
+                  "url": "https://github.com/KindredKJ/NTSA-X/actions/runs/46905514588",
+                  "event": "push",
+                  "workflow": "NTSA-X verified throughput",
+                  "conclusion": "cancelled",
+                  "jobs": 9,
+                  "stepsRecorded": 0,
+                  "jobLogs": "unavailable"
+                }
+              ]
+            },
+            {
+              "number": 31,
+              "pullRequest": "https://github.com/KindredKJ/NTSA-X/pull/31",
+              "sourceSha": "9cf86587387326018718694521d7d6463bb04bab",
+              "mergeSha": "6874be6973b2243bd1640d9584f9c08318a68228",
+              "mergedAt": "2026-12-02T14:41:25Z",
+              "source": "https://github.com/KindredKJ/NTSA-X/blob/6874be6973b2243bd1640d9584f9c08318a68228/docs/ARC2_PUBLIC_EVALUATION.md",
+              "prCommitsAttributedToKindredKJ": 7,
+              "scope": "Fixed-function grid policy and matched control evaluated on 120 ARC-AGI-2 public tasks.",
+              "sourceRuns": [
+                {
+                  "id": 41519075242,
+                  "url": "https://github.com/KindredKJ/NTSA-X/actions/runs/41519075242",
+                  "event": "pull_request",
+                  "workflow": "NTSA-X verified throughput",
+                  "conclusion": "success",
+                  "jobs": 9
+                },
+                {
+                  "id": 41519066116,
+                  "url": "https://github.com/KindredKJ/NTSA-X/actions/runs/41519066116",
+                  "event": "push",
+                  "workflow": "NTSA-X verified throughput",
+                  "conclusion": "success",
+                  "jobs": 9
+                },
+                {
+                  "id": 41519066186,
+                  "url": "https://github.com/KindredKJ/NTSA-X/actions/runs/41519066186",
+                  "event": "push",
+                  "workflow": "ARC-AGI-2 official public-data independent evaluation",
+                  "conclusion": "success",
+                  "jobs": 3
+                }
+              ],
+              "observedSourceTestScope": "Six evaluator tests in the standard Windows and Linux jobs. The dedicated push performed repository-local evaluation and cross-runner comparison. The result does not establish trained-model or official leaderboard performance.",
+              "mergeRuns": [
+                {
+                  "id": 46905537930,
+                  "url": "https://github.com/KindredKJ/NTSA-X/actions/runs/46905537930",
+                  "event": "push",
+                  "workflow": "NTSA-X verified throughput",
+                  "conclusion": "failure",
+                  "jobs": 9,
+                  "stepsRecorded": 0,
+                  "jobLogs": "unavailable"
+                }
+              ]
+            },
+            {
+              "number": 30,
+              "pullRequest": "https://github.com/KindredKJ/NTSA-X/pull/30",
+              "sourceSha": "f21318b54ac8fcb6f3761ca519eba53402b0040a",
+              "mergeSha": "7da9a50a548dce03835e669935896b74518e0334",
+              "mergedAt": "2026-12-02T14:42:01Z",
+              "source": "https://github.com/KindredKJ/NTSA-X/blob/7da9a50a548dce03835e669935896b74518e0334/docs/INTERVENTIONAL_MEMORY_EXPERIMENT.md",
+              "prCommitsAttributedToKindredKJ": 5,
+              "scope": "Experimental interventional belief memory and a seeded synthetic contextual-bandit comparison.",
+              "sourceRuns": [
+                {
+                  "id": 41510770293,
+                  "url": "https://github.com/KindredKJ/NTSA-X/actions/runs/41510770293",
+                  "event": "pull_request",
+                  "workflow": "NTSA-X verified throughput",
+                  "conclusion": "success",
+                  "jobs": 9
+                },
+                {
+                  "id": 41510760322,
+                  "url": "https://github.com/KindredKJ/NTSA-X/actions/runs/41510760322",
+                  "event": "push",
+                  "workflow": "NTSA-X verified throughput",
+                  "conclusion": "success",
+                  "jobs": 9
+                }
+              ],
+              "observedSourceTestScope": "Seven interventional-memory tests on Windows and Linux. External tasks and structural causal discovery remain unverified.",
+              "mergeRuns": [
+                {
+                  "id": 46905652008,
+                  "url": "https://github.com/KindredKJ/NTSA-X/actions/runs/46905652008",
+                  "event": "push",
+                  "workflow": "NTSA-X verified throughput",
+                  "conclusion": "failure",
+                  "jobs": 9,
+                  "stepsRecorded": 0,
+                  "jobLogs": "unavailable"
+                }
+              ]
+            }
+          ],
+          "verification": {
+            "mainUnitCheck": {
+              "sha": "7da9a50a548dce03835e669935896b74518e0334",
+              "gitBlobsVerified": 8,
+              "passes": 27,
+              "scope": "Isolated semantic-memory, interventional-memory, ARC public-evaluator and SDK-policy unit tests. Excludes full runtime integration, native architecture ablation and external evaluation."
+            },
+            "manualRunsReturned": 0,
+            "earlierExperiments": [
+              {
+                "id": 41516634623,
+                "sourceSha": "f572e5c0a9f1970ab6d970d5f5d6b47f14958fed",
+                "url": "https://github.com/KindredKJ/NTSA-X/actions/runs/41516634623"
+              },
+              {
+                "id": 41520672985,
+                "sourceSha": "992d3a38758cd1f5577a19dc94a4311d6760c3bc",
+                "url": "https://github.com/KindredKJ/NTSA-X/actions/runs/41520672985"
+              }
+            ]
+          },
+          "releaseEvidence": {
+            "defaultBranchHeadAtObservation": "7da9a50a548dce03835e669935896b74518e0334",
+            "githubReleasesReturned": 0,
+            "commitStatusesReturned": 0,
+            "deploymentVerified": false
+          }
         }
       ],
       "researchVariants": [
