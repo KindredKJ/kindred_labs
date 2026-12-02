@@ -454,6 +454,14 @@ The [public-dataset evaluation](https://github.com/KindredKJ/NTSA-X/actions/runs
 
 Source-head push and pull-request workflows reported success. Four post-merge push workflows reported failure and the [PR #32 merge run](https://github.com/KindredKJ/NTSA-X/actions/runs/46905514588) was cancelled. Those five runs had no recorded job steps and their logs were unavailable. The exact-SHA queries returned no manual runs. GitHub listed no release, and a deployment tied to these commits could not be verified.
 
+### 2026-12-02 — NTSA-X compositional GF(2) reasoning
+
+[NTSA-X PR #43](https://github.com/KindredKJ/NTSA-X/pull/43) merged to `main` as [`20ebc8bd5fefbb822d54df7aeec4e5846a6f1baf`](https://github.com/KindredKJ/NTSA-X/commit/20ebc8bd5fefbb822d54df7aeec4e5846a6f1baf) from [`6d0118d04b4d31e26bab166cb93fafa7a4271687`](https://github.com/KindredKJ/NTSA-X/commit/6d0118d04b4d31e26bab166cb93fafa7a4271687). GitHub attributes all 47 recorded PR commits and the merge author to KindredKJ, with `web-flow` as merge committer.
+
+The [public implementation](https://github.com/KindredKJ/NTSA-X/blob/20ebc8bd5fefbb822d54df7aeec4e5846a6f1baf/ntsa_x/affine_ciu.py) adds exact affine and XOR composition over GF(2), preimage and fixed-point solving, and partial-input completion across combined constraints. It represents solution spaces with certificates. The [bounded native extension](https://github.com/KindredKJ/NTSA-X/blob/20ebc8bd5fefbb822d54df7aeec4e5846a6f1baf/ntsa_x/affine_extension.py) operates on pre-registered tasks and passes its output to the host as unverified context.
+
+All 67 focused CIU tests passed locally on the exact merge, including exhaustive small-width checks, native extension integration, and persistence across restart. The source [PR](https://github.com/KindredKJ/NTSA-X/actions/runs/46906861013) and [push](https://github.com/KindredKJ/NTSA-X/actions/runs/46906839809) runs and the [merge push run](https://github.com/KindredKJ/NTSA-X/actions/runs/46907523864) reported failure. GitHub provided no job steps or logs for those runs. Neither exact SHA returned a manual or cancelled run. GitHub listed no release, and a deployment tied to these commits could not be verified. The focused run did not establish general reasoning or production performance.
+
 ### 2026-11-28 — BRAINSTEM native structured DCML cycles
 
 [BRAINSTEM PR #16](https://github.com/KindredKJ/kindred-brainstem/pull/16) merged to `main` as [`6e90b3ecbcec54bc830ca43add0d3f8f561f1c7d`](https://github.com/KindredKJ/kindred-brainstem/commit/6e90b3ecbcec54bc830ca43add0d3f8f561f1c7d). All six pull-request commits and the merge author are attributed by GitHub to KindredKJ; the merge committer is `web-flow`. This attribution covers the recorded contribution and does not assign unrelated prior repository content or dependencies to KJ.
