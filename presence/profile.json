@@ -5922,6 +5922,72 @@
             "commitStatusesReturned": 0,
             "deploymentVerified": false
           }
+        },
+        {
+          "id": "ntsa-x-gf2-reasoning-pr43",
+          "title": "NTSA-X compositional GF(2) reasoning",
+          "stage": "merged_main_focused_tests_passed",
+          "localDate": "2026-12-02",
+          "pullRequest": "https://github.com/KindredKJ/NTSA-X/pull/43",
+          "sourceSha": "6d0118d04b4d31e26bab166cb93fafa7a4271687",
+          "mergeSha": "20ebc8bd5fefbb822d54df7aeec4e5846a6f1baf",
+          "mergedAt": "2026-12-02T14:51:26Z",
+          "source": "https://github.com/KindredKJ/NTSA-X/blob/20ebc8bd5fefbb822d54df7aeec4e5846a6f1baf/ntsa_x/affine_ciu.py",
+          "sourceBlobSha": "2b0fa28f63f480626d4b83cb2d65c658d7212bd2",
+          "nativeExtensionSource": "https://github.com/KindredKJ/NTSA-X/blob/20ebc8bd5fefbb822d54df7aeec4e5846a6f1baf/ntsa_x/affine_extension.py",
+          "attribution": "GitHub attributes all 47 recorded PR commits and the merge author to KindredKJ, with web-flow recorded as merge committer.",
+          "scope": "Deterministic affine and XOR composition over GF(2), exact preimages and fixed points, constraint fusion, partial-input completion and solution-space certificates. A bounded native extension accepts pre-registered tasks and passes its output to the host as unverified context.",
+          "verification": {
+            "local": {
+              "sha": "20ebc8bd5fefbb822d54df7aeec4e5846a6f1baf",
+              "focusedPasses": 67,
+              "gitBlobsVerified": 43,
+              "scope": "Focused CIU tests, including exhaustive small-width checks, bounded native extension integration, persistent replay, revision scoping and restart behavior. No dependency stubs."
+            },
+            "ci": [
+              {
+                "sha": "6d0118d04b4d31e26bab166cb93fafa7a4271687",
+                "id": 46906861013,
+                "url": "https://github.com/KindredKJ/NTSA-X/actions/runs/46906861013",
+                "event": "pull_request",
+                "conclusion": "failure",
+                "jobs": 9,
+                "stepsRecorded": 0,
+                "jobLogs": "unavailable"
+              },
+              {
+                "sha": "6d0118d04b4d31e26bab166cb93fafa7a4271687",
+                "id": 46906839809,
+                "url": "https://github.com/KindredKJ/NTSA-X/actions/runs/46906839809",
+                "event": "push",
+                "conclusion": "failure",
+                "jobs": 9,
+                "stepsRecorded": 0,
+                "jobLogs": "unavailable"
+              },
+              {
+                "sha": "20ebc8bd5fefbb822d54df7aeec4e5846a6f1baf",
+                "id": 46907523864,
+                "url": "https://github.com/KindredKJ/NTSA-X/actions/runs/46907523864",
+                "event": "push",
+                "conclusion": "failure",
+                "jobs": 9,
+                "stepsRecorded": 0,
+                "jobLogs": "unavailable"
+              }
+            ],
+            "manualRunsReturned": 0,
+            "cancelledRunsReturned": 0
+          },
+          "releaseEvidence": {
+            "defaultBranchHeadAtObservation": "20ebc8bd5fefbb822d54df7aeec4e5846a6f1baf",
+            "githubReleasesReturned": 0,
+            "commitStatusesReturned": 0,
+            "deploymentVerified": false
+          },
+          "limitations": [
+            "The focused run did not exercise the full repository CI matrix or evaluate production performance or general reasoning."
+          ]
         }
       ],
       "researchVariants": [
