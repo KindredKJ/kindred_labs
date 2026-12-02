@@ -420,6 +420,16 @@ The [SW06 control](https://github.com/KindredKJ/strata-data-port-network/blob/23
 
 Six source PR workflows and six merge push workflows failed with zero recorded steps across 18 jobs and unavailable logs. Neither SHA returned a manual or cancelled run. The default branch was at the merge when checked. GitHub listed no release. Vercel marked the source preview and merge production site revisions ready. Runtime operation of the daemon on those deployments remains unverified.
 
+### 2026-12-01 — SDPN QUIC wire profile and signed activation policy
+
+[SDPN PR #50](https://github.com/KindredKJ/strata-data-port-network/pull/50) merged to `main` as [`fd77980d26ef94b800943bc92e0d9e5f8fab09b6`](https://github.com/KindredKJ/strata-data-port-network/commit/fd77980d26ef94b800943bc92e0d9e5f8fab09b6) from [`cf13e209e5093ef56f04190c6b04d3e6e31f2fe8`](https://github.com/KindredKJ/strata-data-port-network/commit/cf13e209e5093ef56f04190c6b04d3e6e31f2fe8). GitHub attributes the 38 recorded PR commits and the merge author to KindredKJ, with `web-flow` as merge committer.
+
+The [public wire profile](https://github.com/KindredKJ/strata-data-port-network/blob/fd77980d26ef94b800943bc92e0d9e5f8fab09b6/docs/SDPN-UDP-QUIC-WIRE-V1.md) documents a versioned SDPN UDP/QUIC format and a Linux mTLS pilot. The [signed-evidence verifier](https://github.com/KindredKJ/strata-data-port-network/blob/fd77980d26ef94b800943bc92e0d9e5f8fab09b6/docs/SDPN-PHYSICAL-EVIDENCE-VERIFIER-V1.md) validates signed measurements and witness receipts for a per-session activation policy that keeps or restores the baseline when evidence fails. Nineteen focused Node tests passed on the exact merge, covering wire records, signed-evidence fixtures and activation behavior.
+
+All nine source PR workflows and seven merge push workflows reported failure. GitHub recorded no job steps and the job logs were unavailable. Neither exact SHA returned a manual or cancelled run. For an earlier source revision, the [native verifier CTest passed](https://github.com/KindredKJ/strata-data-port-network/actions/runs/42118782536) on the PR test merge, while the native mTLS loopback CTest failed in both the [PR run](https://github.com/KindredKJ/strata-data-port-network/actions/runs/42118782564) and [push run](https://github.com/KindredKJ/strata-data-port-network/actions/runs/42118774905).
+
+The default branch was at the merge when checked. GitHub listed [no release](https://github.com/KindredKJ/strata-data-port-network/releases). Vercel marked the source preview and merge production site revisions ready. The native QUIC pilot was outside the focused rerun. Two-physical-host qualification, live traffic redirection and the 40% p95 improvement target remain unverified.
+
 ### 2026-11-28 — NTSA-X SW12 compositional convergence and recall benchmark source
 
 [NTSA-X PR #42](https://github.com/KindredKJ/NTSA-X/pull/42) merged to `main` as [`5f144e6bd8dcca69986ae9e76aab14893aabd2fe`](https://github.com/KindredKJ/NTSA-X/commit/5f144e6bd8dcca69986ae9e76aab14893aabd2fe). All three pull-request commits and the merge author are attributed by GitHub to KindredKJ; the merge committer is `web-flow`. This attribution covers the recorded contribution and does not assign unrelated prior repository content or dependencies to KJ.
