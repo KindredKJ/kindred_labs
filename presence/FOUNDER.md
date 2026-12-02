@@ -474,6 +474,14 @@ The local run at the [observed `main` head](https://github.com/KindredKJ/NTSA-X/
 
 All nine workflows returned for the exact source and merge SHAs reported failure, including the three merge push runs. Job steps and logs were unavailable. The exact-SHA queries returned no manual or cancelled runs. GitHub listed no release, and deployments tied to these commits could not be verified.
 
+### 2026-12-02 — NTSA-X KRYSTAL single-cycle research implementation
+
+[NTSA-X PR #23](https://github.com/KindredKJ/NTSA-X/pull/23) merged to `main` as [`38bee13555e01901f3c384eaf5142a8026118367`](https://github.com/KindredKJ/NTSA-X/commit/38bee13555e01901f3c384eaf5142a8026118367) from [`aa4647b28e65a17db9eb786167ef47505f277eb7`](https://github.com/KindredKJ/NTSA-X/commit/aa4647b28e65a17db9eb786167ef47505f277eb7). GitHub attributes the ten recorded PR commits and the merge commit to KindredKJ as author.
+
+The [research implementation](https://github.com/KindredKJ/NTSA-X/blob/38bee13555e01901f3c384eaf5142a8026118367/docs/KRYSTAL-SINGLE-CYCLE.md) adds an optional COG-FU path with bounded read-only recall, cognitive and diffusion proposals on one recurrent decoding trajectory, and traces of head disagreement. It implements a single-cycle experiment within the earlier [KRYSTAL design RFC](https://github.com/KindredKJ/NTSA-X/pull/24) research direction. Head agreement is an internal diagnostic. Factual accuracy and trained-checkpoint performance remain unverified.
+
+All eight changed Git blobs were verified locally and all five changed Python files compiled. The three native model tests skipped because PyTorch was unavailable. All four workflows returned for the exact SHAs failed, including two merge push runs. Their job steps and logs were unavailable. The [checkpoint training workflow](https://github.com/KindredKJ/NTSA-X/actions/runs/46908203176) returned no artifacts. No manual or cancelled runs were returned. GitHub listed no release, and deployment remains unverified.
+
 ### 2026-11-28 — BRAINSTEM native structured DCML cycles
 
 [BRAINSTEM PR #16](https://github.com/KindredKJ/kindred-brainstem/pull/16) merged to `main` as [`6e90b3ecbcec54bc830ca43add0d3f8f561f1c7d`](https://github.com/KindredKJ/kindred-brainstem/commit/6e90b3ecbcec54bc830ca43add0d3f8f561f1c7d). All six pull-request commits and the merge author are attributed by GitHub to KindredKJ; the merge committer is `web-flow`. This attribution covers the recorded contribution and does not assign unrelated prior repository content or dependencies to KJ.
